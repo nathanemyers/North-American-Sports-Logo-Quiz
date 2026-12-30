@@ -17,13 +17,13 @@
 
 **Purpose**: A running, empty app with styling and test tools
 
-- [ ] T001 Create the React and TypeScript app with Vite at the repository root, without overwriting `.specify/`, `.claude/` or `specs/`: `package.json`, `index.html`, `vite.config.ts`, `tsconfig.json`, `src/main.tsx`, `src/App.tsx`. Add `.nvmrc` (22), the Node.js range from research.md and a `.gitignore`.
-- [ ] T002 Add Tailwind CSS through its Vite plugin in `vite.config.ts` and `src/index.css`
-- [ ] T003 Set up shadcn/ui on Base UI with the `@/` import shortcut in `components.json`, `tsconfig.json`, `vite.config.ts` and `src/lib/utils.ts`. Resolve the `baseUrl` question noted in research.md.
-- [ ] T004 Add the button, combobox, label, card, badge and alert dialog components in `src/components/ui/`, then remove any package they do not use from `package.json`
-- [ ] T005 Set up Vitest, jsdom and Testing Library in `vite.config.ts` and `tests/setup.ts`
-- [ ] T006 Set up Playwright with axe in `playwright.config.ts`, covering Chromium, Firefox, WebKit and one phone size
-- [ ] T007 Add the `dev`, `build`, `test`, `test:e2e`, `check` and `check:launch` commands from quickstart.md to `package.json`
+- [X] T001 Create the React and TypeScript app with Vite at the repository root, without overwriting `.specify/`, `.claude/` or `specs/`: `package.json`, `index.html`, `vite.config.ts`, `tsconfig.json`, `src/main.tsx`, `src/App.tsx`. Add `.nvmrc` (22), the Node.js range from research.md and a `.gitignore`.
+- [X] T002 Add Tailwind CSS through its Vite plugin in `vite.config.ts` and `src/index.css`
+- [X] T003 Set up shadcn/ui on Base UI with the `@/` import shortcut in `components.json`, `tsconfig.json`, `vite.config.ts` and `src/lib/utils.ts`. Resolve the `baseUrl` question noted in research.md.
+- [X] T004 Add the button, combobox, label, card, badge and alert dialog components in `src/components/ui/`, then remove any package they do not use from `package.json`
+- [X] T005 Set up Vitest, jsdom and Testing Library in `vite.config.ts` and `tests/setup.ts`
+- [X] T006 Set up Playwright with axe in `playwright.config.ts`, covering Chromium, Firefox, WebKit and one phone size
+- [X] T007 Add the `dev`, `build`, `test`, `test:e2e`, `check` and `check:launch` commands from quickstart.md to `package.json`
 
 **Checkpoint**: `npm run dev` shows a styled page, and both test tools run.
 

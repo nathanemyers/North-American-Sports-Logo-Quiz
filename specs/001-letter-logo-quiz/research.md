@@ -58,10 +58,11 @@ Versions were checked against the npm registry on 2026-12-29.
 
 ## Component library
 
-- **Decision**: shadcn/ui on Base UI, adding only button, combobox (which also adds input group), label, card, badge and alert dialog.
+- **Decision**: shadcn/ui on Base UI, adding only button, combobox (which also adds input, input group and textarea), label, card, badge and alert dialog.
 - **Rationale**: shadcn/ui was chosen by the project owner. Base UI is the base its current documentation shows by default. The alert dialog handles focus for "End round" and "Start new round" confirmations.
 - **How it works**: The shadcn command copies component code into `src/components/ui/`. The project then owns and maintains that code, and updates are not automatic.
-- **Setup note**: shadcn/ui's guide for existing Vite projects uses an `@/` import shortcut with TypeScript's `baseUrl` setting. Confirm that setting still works in TypeScript 7 during setup, and use `paths` alone if it does not.
+- **Setup note**: shadcn/ui's guide for existing Vite projects uses an `@/` import shortcut with TypeScript's `baseUrl` setting. This project uses `paths` alone, which passes the type check and build in TypeScript 7.1, so `baseUrl` is not needed.
+- **Changes from the default setup**: `shadcn eject` copied the shared styles into `src/index.css`, so the `shadcn` package is not a dependency. The Geist font was removed in favor of system fonts. Class names are merged by shadcn's own `cn` package, which replaces clsx and tailwind-merge.
 - **Alternatives considered**: shadcn/ui on Radix UI, which is also supported.
 - **Sources**: [Vite setup](https://ui.shadcn.com/docs/installation/vite), [alert dialog](https://ui.shadcn.com/docs/components/alert-dialog)
 

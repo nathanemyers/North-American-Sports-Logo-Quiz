@@ -51,9 +51,9 @@ ships with the site as JSON. An unfinished round is kept in the browser's local 
 | React, React DOM, Vite, @vitejs/plugin-react | Chosen by the project owner |
 | Tailwind CSS, @tailwindcss/vite | Chosen by the project owner for styling |
 | shadcn/ui components | Chosen by the project owner as the component library. Their code is copied into `src/components/ui/`, so the project owns it. |
-| Packages the shadcn/ui components need: @base-ui/react, class-variance-authority, clsx, tailwind-merge, lucide-react, tw-animate-css | Behavior, style variants, icons and animation used by the copied components. Any the chosen components do not use are left out. |
+| Packages the shadcn/ui components need: @base-ui/react, class-variance-authority, cn, lucide-react, tw-animate-css | Behavior, style variants, class name merging, icons and animation used by the copied components. Any the chosen components do not use are left out. |
 | TypeScript and type packages | Catches mistakes in catalog data and scoring before the game runs |
-| Vitest, jsdom, Testing Library, user-event | Principle IV requires automated tests; Vitest reuses the Vite setup |
+| Vitest, jsdom, Testing Library, jest-dom, user-event | Principle IV requires automated tests; Vitest reuses the Vite setup |
 | Playwright, @axe-core/playwright | Tests real browsers, phone size, keyboard play and accessibility (SC-005, Principle III) |
 | Stored data: one unfinished round | Rounds are 95 logos long, and FR-027 requires resuming. It stays on the device and is deleted when the round ends. |
 
@@ -110,7 +110,7 @@ src/
 │   ├── round.ts          # Moves and score
 │   └── storage.ts        # Save, load and delete the unfinished round
 └── components/
-    ├── ui/               # shadcn/ui: button, combobox, input-group, label, card, badge, alert-dialog
+    ├── ui/               # shadcn/ui: button, combobox, input, input-group, textarea, label, card, badge, alert-dialog
     ├── StartScreen.tsx
     ├── TeamPicker.tsx    # Autocomplete box
     ├── QuestionScreen.tsx
