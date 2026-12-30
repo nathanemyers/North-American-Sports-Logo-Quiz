@@ -38,13 +38,13 @@ Cleveland Sirens (starting in 2028, approved by the project owner).
 
 | Letter | Team | Logo | Type | Source |
 |---|---|---|---|---|
-| F | Atlanta Falcons | Falcon drawn in the shape of an F | Primary | [view](https://www.sportslogos.net/logos/view/299) |
+| F | Atlanta Falcons | Bird of prey drawn in the shape of an F | Primary | [view](https://www.sportslogos.net/logos/view/299) |
 | B | Baltimore Ravens | Slanted purple and gold B | Alternate | [view](https://www.sportslogos.net/logos/view/315) |
 | C | Chicago Bears | Orange wishbone C | Helmet | [view](https://www.sportslogos.net/logos/view/16933452002) |
 | B | Cincinnati Bengals | Tiger-striped B | Primary | [view](https://www.sportslogos.net/logos/view/15420492021) |
 | G | Green Bay Packers | White G in a green oval | Primary | [view](https://www.sportslogos.net/logos/view/dcy03myfhffbki5d7il3) |
 | H | Houston Texans | Ornate H with a star | Alternate | [view](https://www.sportslogos.net/logos/view/15777972024) |
-| C | Indianapolis Colts | Blue C with an Indiana-shaped cutout | Alternate | [view](https://www.sportslogos.net/logos/view/15868532020) |
+| C | Indianapolis Colts | Blue C with a state-shaped cutout | Alternate | [view](https://www.sportslogos.net/logos/view/15868532020) |
 | V | Minnesota Vikings | Purple V with horn-like tips | Alternate | [view](https://www.sportslogos.net/logos/view/4qsdfvqw9p4aqiy79ebr) |
 | E | Philadelphia Eagles | Green angular E | Alternate | [view](https://www.sportslogos.net/logos/view/16792692022) |
 | T | Tennessee Titans | White T with stars in a blue circle | Primary | [view](https://www.sportslogos.net/logos/view/16097582026) |
@@ -59,7 +59,7 @@ Cleveland Sirens (starting in 2028, approved by the project owner).
 | V | Cleveland Cavaliers | V drawn as a net under a ball | Alternate | [view](https://www.sportslogos.net/logos/view/22226732023) |
 | M | Dallas Mavericks | Blue M over a basketball and shield | Alternate | [view](https://www.sportslogos.net/logos/view/22839302018) |
 | W | Golden State Warriors | Gold W in a blue circle | Alternate | [view](https://www.sportslogos.net/logos/view/23521842020) |
-| R | Houston Rockets | Red R shaped as a rocket launch | Alternate | [view](https://www.sportslogos.net/logos/view/23033212027) |
+| R | Houston Rockets | Red R with a pointed top and trails below | Alternate | [view](https://www.sportslogos.net/logos/view/23033212027) |
 | P | Indiana Pacers | P with a basketball in motion | Alternate | [view](https://www.sportslogos.net/logos/view/22443882026) |
 | L | Los Angeles Lakers | Purple L over a basketball | Alternate | [view](https://www.sportslogos.net/logos/view/g4it82hxi9dg55krqieloy4io) |
 | M | Milwaukee Bucks | Small M inside a basketball | Alternate | [view](https://www.sportslogos.net/logos/view/22599292016) |
@@ -89,9 +89,9 @@ Cleveland Sirens (starting in 2028, approved by the project owner).
 | H | Houston Astros | White H on an orange star | Alternate | [view](https://www.sportslogos.net/logos/view/492967532013) |
 | A | Houston Astros | Navy A with a shooting star | Cap | [view](https://www.sportslogos.net/logos/view/492939022025) |
 | A | Los Angeles Angels | Red A with a halo | Primary | [view](https://www.sportslogos.net/logos/view/652143892016) |
-| M | Miami Marlins | M with a leaping marlin | Alternate | [view](https://www.sportslogos.net/logos/view/363742192019) |
-| F | Miami Marlins | F with a marlin (Florida-era throwback) | Cap | [view](https://www.sportslogos.net/logos/view/363717712026) |
-| M | Milwaukee Brewers | M on a map of Wisconsin | Alternate | [view](https://www.sportslogos.net/logos/view/6481722020) |
+| M | Miami Marlins | M with a leaping billfish | Alternate | [view](https://www.sportslogos.net/logos/view/363742192019) |
+| F | Miami Marlins | F with a billfish wrapped around it | Cap | [view](https://www.sportslogos.net/logos/view/363717712026) |
+| M | Milwaukee Brewers | M on a map of a US state | Alternate | [view](https://www.sportslogos.net/logos/view/6481722020) |
 | M | Minnesota Twins | M under a red star | Alternate | [view](https://www.sportslogos.net/logos/view/6595172023) |
 | P | Philadelphia Phillies | Rounded white P | Cap | [view](https://www.sportslogos.net/logos/view/ya6m9cyfm1h9uildz4yseecps) |
 | P | Philadelphia Phillies | Retro P with a baseball swirl | Cap | [view](https://www.sportslogos.net/logos/view/7029742019) |
@@ -111,17 +111,17 @@ Cleveland Sirens (starting in 2028, approved by the project owner).
 |---|---|---|---|---|
 | D | Anaheim Ducks | Webbed foot shaped as a D | Alternate | [view](https://www.sportslogos.net/logos/view/173639342025) |
 | B | Boston Bruins | B in a spoked wheel | Primary | [view](https://www.sportslogos.net/logos/view/367442026) |
-| C | Calgary Flames | Flaming C | Primary | [view](https://www.sportslogos.net/logos/view/548202021) |
+| C | Calgary Flames | C with fire trailing behind it | Primary | [view](https://www.sportslogos.net/logos/view/548202021) |
 | C | Chicago Blackhawks | C with crossed tomahawks | Alternate | [view](https://www.sportslogos.net/logos/view/785342000) |
 | A | Colorado Avalanche | A with swirling snow | Primary | [view](https://www.sportslogos.net/logos/view/64) |
 | C | Colorado Avalanche | Burgundy C around a black puck | Secondary | [view](https://www.sportslogos.net/logos/view/824802018) |
-| D | Dallas Stars | D on a green star | Primary | [view](https://www.sportslogos.net/logos/view/1043322022) |
+| D | Dallas Stars | D on a green five-pointed shape | Primary | [view](https://www.sportslogos.net/logos/view/1043322022) |
 | M | Minnesota Wild | Green thorn-like M | Alternate | [view](https://www.sportslogos.net/logos/view/1597832018) |
 | C | Montréal Canadiens | Red C around a smaller H | Primary | [view](https://www.sportslogos.net/logos/view/124) |
 | S | Ottawa Senators | S in a winged laurel | Alternate | [view](https://www.sportslogos.net/logos/view/2114162021) |
 | P | Philadelphia Flyers | Winged P with an orange dot | Primary | [view](https://www.sportslogos.net/logos/view/2231452024) |
 | S | Seattle Kraken | Tentacled S with a red eye | Primary | [view](https://www.sportslogos.net/logos/view/674079522022) |
-| U | Utah Mammoth | U with a mammoth tusk | Alternate | [view](https://www.sportslogos.net/logos/view/694466102026) |
+| U | Utah Mammoth | U with a curved white tusk | Alternate | [view](https://www.sportslogos.net/logos/view/694466102026) |
 | V | Vancouver Canucks | V with a lumberjack | Alternate | [view](https://www.sportslogos.net/logos/view/mo4s55icd2yfae5f644c) |
 | C | Vancouver Canucks | Orca shaped as a C | Primary | [view](https://www.sportslogos.net/logos/view/2920842020) |
 | C | Vancouver Canucks | Rink and stick shaped as a C | Alternate | [view](https://www.sportslogos.net/logos/view/2988772020) |
@@ -145,7 +145,7 @@ Cleveland Sirens (starting in 2028, approved by the project owner).
 |---|---|---|---|---|
 | A | Atlanta Dream | White A with a star in a shield | Alternate | [view](https://www.sportslogos.net/logos/view/261495002020) |
 | S | Cleveland Sirens | Clear S, but the listing starts in 2028 | Alternate | [view](https://www.sportslogos.net/logos/view/698257342028) |
-| H | Houston Comets | H crossed by a comet | Alternate | [view](https://www.sportslogos.net/logos/view/700745212027) |
+| H | Houston Comets | H crossed by a streaking ball of light | Alternate | [view](https://www.sportslogos.net/logos/view/700745212027) |
 | F | Indiana Fever | Script F with a basketball | Alternate | [view](https://www.sportslogos.net/logos/view/v6t3jvrvccgw0dkgfod2q3kyr) |
 | M | Phoenix Mercury | Lowercase m on an orange and purple ball | Alternate | [view](https://www.sportslogos.net/logos/view/31048542026) |
 | P | Portland Fire | Red blackletter P on a basketball | Alternate | [view](https://www.sportslogos.net/logos/view/694661082026) |
@@ -173,13 +173,13 @@ Cleveland Sirens (starting in 2028, approved by the project owner).
 
 The project owner reviewed 20 borderline logos on 2026-12-29 and approved 17. The approved logos are in the counts and tables above:
 
-- Atlanta Falcons F: Falcon drawn in the shape of an F
+- Atlanta Falcons F: Bird of prey drawn in the shape of an F
 - Cleveland Cavaliers V: V drawn as a net under a ball
 - Milwaukee Bucks M: Small M inside a basketball
 - New Orleans Pelicans N: N in a wheel-like ball that may also read as an O
 - Athletics A: A followed by a smaller 's
 - Baltimore Orioles O: O followed by a smaller 's
-- Milwaukee Brewers M: M on a map of Wisconsin
+- Milwaukee Brewers M: M on a map of a US state
 - Seattle Mariners M: Trident drawn as an M
 - Toronto Blue Jays T: T mostly covered by a maple leaf
 - Vancouver Canucks C: Orca shaped as a C
@@ -198,6 +198,15 @@ These were excluded:
 | NBA | U | San Antonio Spurs | Spur that stands in for the U in SPURS | Alternate | [view](https://www.sportslogos.net/logos/view/828) |
 | NBA | J | Utah Jazz | Music note that stands in for the J in JAZZ | Alternate | [view](https://www.sportslogos.net/logos/view/23423312026) |
 | WNBA | A | Las Vegas Aces | Diamond with an abstract A | Alternate | [view](https://www.sportslogos.net/logos/view/657584412024) |
+
+## Status values
+
+The `status` column in the CSV is one of:
+
+- `qualifies`: in the quiz.
+- `qualifies (owner decision)`: in the quiz, approved after review.
+- `excluded (owner decision)`: reviewed and left out.
+- `removed (owner decision)`: was in the quiz and has been taken out.
 
 ## Possible look-alikes
 
