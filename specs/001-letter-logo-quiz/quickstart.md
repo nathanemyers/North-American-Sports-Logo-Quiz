@@ -26,7 +26,7 @@ npx playwright install
 
 | # | Do this | Expect | Covers |
 |---|---|---|---|
-| 1 | Start a round | First logo, "1 of 95", score 0 | FR-002, FR-007 |
+| 1 | Start a round | First logo, "1 of 107", score 0 | FR-002, FR-007 |
 | 2 | Play every logo | Letters run A to Z, logos within a letter are not sorted by league, each logo appears once | FR-004, FR-010 |
 | 3 | Guess correctly | +5, team and league shown | FR-006, FR-022 |
 | 4 | Guess wrong | -3, correct team shown | FR-022 |

@@ -75,7 +75,7 @@ Points and costs are stored when they happen, so later rule changes do not alter
 | Asking | Correct guess | Answered | +5 |
 | Asking | Wrong guess | Answered | -3 |
 | Asking | Pass | Answered | 0 |
-| Asking | Image fails to load | Asking next logo, or Finished | Hint cost for that logo refunded |
+| Asking | Image fails to load while the site responds | Asking next logo, or Finished | Hint cost for that logo refunded |
 | Answered | Continue | Asking next logo, or Finished after the last | No change |
 | Asking or Answered | End round | Finished | No change |
 
@@ -88,4 +88,5 @@ Points and costs are stored when they happen, so later rule changes do not alter
 1. If the data is missing, unreadable or an unknown version, delete it and show the start screen.
 2. Drop unplayed logos that are no longer in the catalog. Keep past results and their hint costs. The review shows "Logo no longer available" for a past result whose logo is gone.
 3. If the current logo was dropped, refund any hint bought for it and move to the next one. If none remain, finish the round.
-4. Logos added to the catalog since the round began are not included.
+4. If the current logo was already answered and is gone, move to the next one. Its result stays.
+5. Logos added to the catalog since the round began are not included.

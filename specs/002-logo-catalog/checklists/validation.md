@@ -10,8 +10,8 @@ the catalog, using drawn shapes in place of real logos.
 | 1 | Pass | The real page, `service.test.ts`, `publish.test.ts` |
 | 2 | Pass | `normalize.test.ts`, `images.spec.ts` |
 | 3 | Pass | `normalize.test.ts`, `images.spec.ts` |
-| 4 | Partly | The logo becomes ready and its image is in the built site. The quiz screens do not exist yet, so nobody has seen it in the quiz. |
-| 5 | Partly | Previews are 240 and 320 pixels and file names are random ids. They cannot be compared with the quiz until its screens exist. |
+| 4 | Pass | The quiz's `round.spec.ts` plays all 108 logos, and each one is visible on the quiz's gray panel |
+| 5 | Pass | The previews and the quiz both use 240 and 320 pixels and the same gray. File names are random ids. |
 | 6 | Pass | `images.test.ts` |
 | 7 | Pass | `images.spec.ts`, `validate.test.ts` |
 | 8 | Pass | `decisions.test.ts`, `new-logo.spec.ts` |
@@ -26,6 +26,12 @@ the catalog, using drawn shapes in place of real logos.
 
 Every view passes the automated accessibility check, and a logo can be reviewed from start to finish
 with only the keyboard (`accessibility.spec.ts`).
+
+Scenarios 4 and 5 were finished on 2026-12-30, once the quiz screens existed.
+
+**Found while checking scenario 4:** the two Toronto Tempo logos, `l-49e6` and `l-f741`, are the same
+picture. They were listed as different designs. The owner chose to remove one the same day, so `l-49e6` left the
+quiz and 107 logos remain. `l-f741` stays, because its description matches the picture.
 
 ## Timing
 
@@ -44,5 +50,6 @@ there is no timing from that.
 
 ## Spot check (SC-006)
 
-Not done. T050 needs someone other than the owner to check 20 logos. It matters more because the logos
+Not done when the catalog was closed on 2026-12-30. It is now T052 in the quiz's task list, and the results
+still go here. It needs someone other than the owner to check 20 logos. It matters more because the logos
 were not confirmed one by one.

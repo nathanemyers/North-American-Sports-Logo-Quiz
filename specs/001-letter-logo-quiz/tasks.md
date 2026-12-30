@@ -38,11 +38,11 @@
 - [X] T010 Create `src/data/logos.json` with every entry in logo-inventory.csv whose status starts with `qualifies`. Check each description by eye for words that hint at the team. Follow data-model.md for `Logo.id`, `Logo.teamId`, `Logo.letter`, `Logo.image`, `Logo.description`, `Logo.type`, `Logo.source` and `Logo.checkedOn`.
 - [X] T011 Create `scripts/make-placeholders.ts` and use it to generate a clearly marked placeholder letter for each logo in `public/logos/`. It must never overwrite an existing image.
 - [X] T012 Test every validation rule in contracts/catalog-format.md in `tests/unit/catalog.test.ts`, counting the expected logos from logo-inventory.csv
-- [ ] T013 [P] Define the point values and the hint type list in `src/game/rules.ts`, following the Rules table in data-model.md. Include the league hint so its cost has one home.
-- [ ] T014 [P] Set theme colors that meet AA contrast, a visible focus outline, 44 pixel controls and reduced motion in `src/index.css` and `src/components/ui/`
-- [ ] T015 [P] Create the non-affiliation notice in `src/components/Notice.tsx` and show it on every screen from `src/App.tsx`
+- [X] T013 [P] Define the point values and the hint type list in `src/game/rules.ts`, following the Rules table in data-model.md. Include the league hint so its cost has one home.
+- [X] T014 [P] Set theme colors that meet AA contrast, a visible focus outline, 44 pixel controls and reduced motion in `src/index.css` and `src/components/ui/`
+- [X] T015 [P] Create the non-affiliation notice in `src/components/Notice.tsx` and show it on every screen from `src/App.tsx`
 
-**Checkpoint**: The catalog test passes with 191 teams and every approved logo in the catalog (108 today).
+**Checkpoint**: The catalog test passes with 191 teams and every approved logo in the catalog (107 today).
 
 ---
 
@@ -54,32 +54,32 @@
 
 ### Game rules
 
-- [ ] T016 [P] [US1] Order logos by letter, with random order inside each letter, in `src/game/order.ts`
+- [X] T016 [P] [US1] Order logos by letter, with random order inside each letter, in `src/game/order.ts`
 - [X] T017 [P] [US1] Find teams for the autocomplete box in `src/game/search.ts`, following "Guessing a team" in research.md
-- [ ] T018 [US1] Implement start, guess, pass, image failure, continue, end round and the calculated score in `src/game/round.ts`, following the states table in data-model.md and `Round.order`, `Round.position`, `Round.results`, `Round.hints`, `Result.logoId`, `Result.outcome`, `Result.guessTeamId` and `Result.points` there
-- [ ] T019 [US1] Save, load, check and delete the unfinished round in `src/game/storage.ts`, following "Loading a saved round" and `Round.version` in data-model.md. The game must still work when storage is blocked.
+- [X] T018 [US1] Implement start, guess, pass, image failure, continue, end round and the calculated score in `src/game/round.ts`, following the states table in data-model.md and `Round.order`, `Round.position`, `Round.results`, `Round.hints`, `Result.logoId`, `Result.outcome`, `Result.guessTeamId` and `Result.points` there
+- [X] T019 [US1] Save, load, check and delete the unfinished round in `src/game/storage.ts`, following "Loading a saved round" and `Round.version` in data-model.md. The game must still work when storage is blocked.
 
 ### Rule tests
 
-- [ ] T020 [P] [US1] Test letter order, no repeats, and random order within a letter using a fixed random source rather than chance, in `tests/unit/order.test.ts`
-- [ ] T021 [P] [US1] Test search for every team's full name, nickname and short names, plus accents, capitals, searches across words, the 2-character minimum and no matches, in `tests/unit/search.test.ts`
-- [ ] T022 [P] [US1] Test every move, image failure, scores below 0, one guess per logo and ending early in `tests/unit/round.test.ts`
-- [ ] T023 [P] [US1] Test resuming before and after an answer, damaged data, unknown versions, blocked storage and removed logos in `tests/unit/storage.test.ts`
+- [X] T020 [P] [US1] Test letter order, no repeats, and random order within a letter using a fixed random source rather than chance, in `tests/unit/order.test.ts`
+- [X] T021 [P] [US1] Test search for every team's full name, nickname and short names, plus accents, capitals, searches across words, the 2-character minimum and no matches, in `tests/unit/search.test.ts`
+- [X] T022 [P] [US1] Test every move, image failure, scores below 0, one guess per logo and ending early in `tests/unit/round.test.ts`
+- [X] T023 [P] [US1] Test resuming before and after an answer, damaged data, unknown versions, blocked storage and removed logos in `tests/unit/storage.test.ts`
 
 ### Screens
 
-- [ ] T024 [P] [US1] Build the autocomplete box in `src/components/TeamPicker.tsx` with the combobox, following the Question section of contracts/ui-contract.md
-- [ ] T025 [P] [US1] Build the start screen with the rules, point values, logo count, **Resume** and **Start new round** in `src/components/StartScreen.tsx`
-- [ ] T026 [US1] Build the question screen in `src/components/QuestionScreen.tsx`: logo, position, score, team box, **Guess**, **Pass**, result, **Continue** and **End round** with confirmation. Load the next image early, and skip a logo whose image fails.
-- [ ] T027 [P] [US1] Build the end screen with the final score, a basic review (each logo played, its team and the result in words) and **Play again** in `src/components/ReviewScreen.tsx`
-- [ ] T028 [US1] Connect the screens to the round and save after every move in `src/App.tsx`
-- [ ] T029 [US1] Add focus movement, screen reader announcements and protection against holding Enter in `src/components/QuestionScreen.tsx`
+- [X] T024 [P] [US1] Build the autocomplete box in `src/components/TeamPicker.tsx` with the combobox, following the Question section of contracts/ui-contract.md
+- [X] T025 [P] [US1] Build the start screen with the rules, point values, logo count, **Resume** and **Start new round** in `src/components/StartScreen.tsx`
+- [X] T026 [US1] Build the question screen in `src/components/QuestionScreen.tsx`: logo, position, score, team box, **Guess**, **Pass**, result, **Continue** and **End round** with confirmation. Load the next image early, and skip a logo whose image fails.
+- [X] T027 [P] [US1] Build the end screen with the final score, a basic review (each logo played, its team and the result in words) and **Play again** in `src/components/ReviewScreen.tsx`
+- [X] T028 [US1] Connect the screens to the round and save after every move in `src/App.tsx`
+- [X] T029 [US1] Add focus movement, screen reader announcements and protection against holding Enter in `src/components/QuestionScreen.tsx`
 
 ### Screen tests
 
-- [ ] T030 [P] [US1] Test the team box in `tests/components/TeamPicker.test.tsx`: picking does not submit, no leagues are shown, and changing the text clears the pick
-- [ ] T031 [P] [US1] Test guess, pass, result and end round in `tests/components/QuestionScreen.test.tsx`
-- [ ] T032 [US1] Test a full round, a reload before and after an answer, ending early with a review of the logos played, and results appearing within 1 second (SC-004) in `tests/e2e/round.spec.ts`
+- [X] T030 [P] [US1] Test the team box in `tests/components/TeamPicker.test.tsx`: picking does not submit, no leagues are shown, and changing the text clears the pick
+- [X] T031 [P] [US1] Test guess, pass, result and end round in `tests/components/QuestionScreen.test.tsx`
+- [X] T032 [US1] Test a full round, a reload before and after an answer, ending early with a review of the logos played, and results appearing within 1 second (SC-004) in `tests/e2e/round.spec.ts`
 
 **Checkpoint**: The quiz is playable from start to finish without hints. This is the MVP.
 
@@ -91,12 +91,12 @@
 
 **Independent Test**: Buy a hint, guess correctly, and confirm the league was shown, the score fell by 3 and then rose by 5.
 
-- [ ] T033 [US2] Add buying a hint to `src/game/round.ts`: charge once per logo and hint type, allow scores below 0, refund only when the logo can no longer be shown (FR-022), and record the cost paid in `Round.hints` as defined in data-model.md
-- [ ] T034 [US2] Add the hint button with its cost, and the revealed league, to `src/components/QuestionScreen.tsx`, announced to screen readers
-- [ ] T035 [P] [US2] Show the hint cost in the rules in `src/components/StartScreen.tsx`
-- [ ] T036 [P] [US2] Test every combination of hint with correct, wrong, pass, end early and image failure, and that a second hint type can be added through `src/game/rules.ts` alone, in `tests/unit/hints.test.ts`
-- [ ] T037 [P] [US2] Test in `tests/components/hints.test.tsx` that a hint does not change the suggestions
-- [ ] T038 [US2] Test buying a hint, reloading and guessing in `tests/e2e/hints.spec.ts`
+- [X] T033 [US2] Add buying a hint to `src/game/round.ts`: charge once per logo and hint type, allow scores below 0, refund only when the logo can no longer be shown (FR-022), and record the cost paid in `Round.hints` as defined in data-model.md
+- [X] T034 [US2] Add the hint button with its cost, and the revealed league, to `src/components/QuestionScreen.tsx`, announced to screen readers
+- [X] T035 [P] [US2] Show the hint cost in the rules in `src/components/StartScreen.tsx`
+- [X] T036 [P] [US2] Test every combination of hint with correct, wrong, pass, end early and image failure, and that a second hint type can be added through `src/game/rules.ts` alone, in `tests/unit/hints.test.ts`
+- [X] T037 [P] [US2] Test in `tests/components/hints.test.tsx` that a hint does not change the suggestions
+- [X] T038 [US2] Test buying a hint, reloading and guessing in `tests/e2e/hints.spec.ts`
 
 **Checkpoint**: Scores match FR-022 with and without a hint.
 
@@ -108,9 +108,9 @@
 
 **Independent Test**: Finish a round with known answers and compare them with the review.
 
-- [ ] T039 [US3] Add each logo's league, hint, net points and a result icon to the review in `src/components/ReviewScreen.tsx`, and handle failed and removed logos as contracts/ui-contract.md describes
-- [ ] T040 [P] [US3] Test the list for correct, wrong, passed and hinted logos, failed and removed logos, and after ending early, in `tests/components/ReviewScreen.test.tsx`
-- [ ] T041 [US3] Compare the review with a played round in `tests/e2e/review.spec.ts`
+- [X] T039 [US3] Add each logo's league, hint, net points and a result icon to the review in `src/components/ReviewScreen.tsx`, and handle failed and removed logos as contracts/ui-contract.md describes
+- [X] T040 [P] [US3] Test the list for correct, wrong, passed and hinted logos, failed and removed logos, and after ending early, in `tests/components/ReviewScreen.test.tsx`
+- [X] T041 [US3] Compare the review with a played round in `tests/e2e/review.spec.ts`
 
 **Checkpoint**: All three stories work.
 
@@ -118,12 +118,12 @@
 
 ## Phase 6: Polish and Launch Checks
 
-- [ ] T042 [P] Run axe on every screen, dialog and open suggestion list in `tests/e2e/accessibility.spec.ts`
-- [ ] T043 [P] Play with only the keyboard, at phone size and at 320 pixels wide in `tests/e2e/devices.spec.ts`
-- [ ] T044 [P] Check in `tests/e2e/no-spoilers.spec.ts` that visible text, descriptions, image names and the title never show the correct team before an answer
+- [X] T042 [P] Run axe on every screen, dialog and open suggestion list in `tests/e2e/accessibility.spec.ts`
+- [X] T043 [P] Play with only the keyboard, at phone size and at 320 pixels wide in `tests/e2e/devices.spec.ts`
+- [X] T044 [P] Check in `tests/e2e/no-spoilers.spec.ts` that visible text, descriptions, image names and the title never show the correct team before an answer
 - [X] T045 [P] Create `content/rights-decision.json` as pending and `scripts/check-launch.ts`, which fails while the decision is pending or any placeholder image remains
-- [ ] T046 [P] Write `README.md` with setup, commands, and how to change point values, add a hint type and remove a logo
-- [ ] T047 Run every scenario in quickstart.md, do a manual keyboard and screen reader check, and record the results in `specs/001-letter-logo-quiz/checklists/validation.md`
+- [X] T046 [P] Write `README.md` with setup, commands, and how to change point values, add a hint type and remove a logo
+- [ ] T047 Run every scenario in quickstart.md, and finish scenarios 4 and 5 in `specs/002-logo-catalog/quickstart.md`, do a manual keyboard and screen reader check, and record the results in `specs/001-letter-logo-quiz/checklists/validation.md`. Done except for listening with a real screen reader, which needs a person.
 
 ---
 
@@ -135,6 +135,7 @@ These do not block building, but they do block a public launch.
 - [X] T049 Record the decision on look-alike logos in `specs/001-letter-logo-quiz/logo-inventory.md`. Decided 2026-12-30: look-alikes stay, and no logo is removed for looking like another.
 - [ ] T050 Record the rights decision in `content/rights-decision.json`
 - [ ] T051 Try the quiz with test players against SC-001 and SC-002, and record the results in `specs/001-letter-logo-quiz/checklists/validation.md`
+- [ ] T052 Ask someone other than the owner to spot check 20 logos: each image must match its team, letter and description (SC-006 in the logo catalog spec). Record the results in `specs/002-logo-catalog/checklists/validation.md`. Moved from T050 in the catalog's task list.
 
 ---
 
@@ -145,7 +146,7 @@ These do not block building, but they do block a public launch.
 - **Polish** follows all three stories. T045 and T046 can start after Setup.
 - T010 needs T009. T011 needs T010. T012 needs T009 to T011.
 - T018 needs T008 and T013. T019 needs T018. T024 needs T017. T026 needs T018 and T024. T028 needs T019 and T025 to T027.
-- T049 is done. T051 needs T048, so test players only see real logos.
+- T049 is done. T051 needs T048, so test players only see real logos. T052 can be done now.
 
 ## Parallel Examples
 
