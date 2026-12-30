@@ -2281,11 +2281,16 @@
     "description": "T with speed lines",
     "source": "https://www.sportslogos.net/logos/view/692233952026",
     "checkedOn": "2026-12-29",
-    "status": "approved",
+    "status": "removed",
     "decisions": [
       {
         "action": "approved",
         "date": "2026-12-29"
+      },
+      {
+        "action": "removed",
+        "date": "2026-12-30",
+        "reason": "Same picture as l-f741, whose description and listing match it."
       }
     ],
     "image": {

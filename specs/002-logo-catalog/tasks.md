@@ -138,7 +138,7 @@ These use the finished page and do not block building it.
 
 - [X] T048 Add and confirm images for the approved logos on the review page, and remove those with no usable image, so every approved logo in `catalog/logos.json` has a real image. This completes T048 in the quiz's task list.
 - [X] T049 Record the starting look-alike pairs in `catalog/pairs.json`. Decided 2026-12-30: keep both logos of each pair. This completes T049 in the quiz's task list.
-- [ ] T050 Ask someone else to spot check 20 logos (SC-006). Record the results in `specs/002-logo-catalog/checklists/validation.md`.
+- T050 **Moved, not done.** The spot check of 20 logos by someone else (SC-006) is now T052 in the quiz's task list, because the catalog was closed on 2026-12-30.
 
 ---
 
@@ -150,7 +150,7 @@ These use the finished page and do not block building it.
 - T005 to T009 need T004. T010 needs T005 to T007. T011 needs T001 and T010. T012 needs T009 to T011. T016 needs T009 and T010. T017 needs T005 to T010.
 - T020 needs T019. T021 needs T017 and T019. T022 needs T021. T023 needs T022. T026 needs T025. T027 needs T024 and T026.
 - T043 needs T008. T044 needs T002 and T011. T045 needs all four stories.
-- T050 needs T048. T049 is done.
+- T048 and T049 are done. T050 moved to the quiz's T052.
 - The quiz screens are not needed. Until the quiz's T026 is built, the previews on the review page show how a logo will look.
 
 ## Requirement Coverage
@@ -169,7 +169,7 @@ These use the finished page and do not block building it.
 | SC-002, SC-003 | T047 |
 | SC-004 | T014 |
 | SC-005 | T013, T038 |
-| SC-006 | T050 |
+| SC-006 | T050, moved to the quiz's T052 |
 | SC-007 | T016 |
 | SC-008 | T020 |
 

@@ -4,7 +4,7 @@
 
 **Created**: 2026-12-29
 
-**Status**: Approved by the project owner on 2026-12-29
+**Status**: Closed by the project owner on 2026-12-30. Approved on 2026-12-29. The spot check (SC-006) was not done and moved to T052 in the [quiz's task list](../001-letter-logo-quiz/tasks.md). SC-002 and SC-003 were not timed with a person.
 
 **Input**: User description: "create a spec for cateloging logos"
 
@@ -154,7 +154,7 @@ The owner rechecks logos over time, and updates or removes those that a team no 
 ### Measurable Outcomes
 
 - **SC-001**: Every logo shown to players has a real image that the owner has confirmed.
-- **SC-002**: The owner can review and confirm a logo whose image is already added in under 1 minute, so all 108 take less than 2 hours.
+- **SC-002**: The owner can review and confirm a logo whose image is already added in under 1 minute, so all 107 take less than 2 hours.
 - **SC-003**: The owner can add a new candidate in under 3 minutes.
 - **SC-004**: In a test with deliberately bad entries, 100% of missing details, unknown teams, repeated sources and exact team names in descriptions are caught.
 - **SC-005**: Every decision about a logo made after this feature starts can be looked up with its date, and with its reason where one is required.
@@ -167,7 +167,7 @@ The owner rechecks logos over time, and updates or removes those that a team no 
 - The project owner is the only person who catalogs logos. No accounts or permissions are needed.
 - This spec covers how logos are cataloged. The [quiz spec](../001-letter-logo-quiz/spec.md) still sets which logos qualify and how they are played. Its tasks T048 (real images) and T049 (look-alikes) are carried out through this feature.
 - SportsLogos.net stays the listing source for existing entries. It shows that a logo exists and is current, and images may be taken from it when no official one is found.
-- Some logos may have no usable image available, so fewer than 108 logos may be in the quiz at launch.
+- Some logos may have no usable image available, so fewer than 107 logos may be in the quiz at launch.
 - The exact image size and margin are set in the plan. They must look sharp at the largest size the quiz shows.
 - "Same size" means the same square and margin. Logos are not adjusted by eye to look equally heavy.
 - The review page is used on a computer. It does not need to work on a phone, but it shows how images look at phone size.
