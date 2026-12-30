@@ -4,7 +4,7 @@
 
 ## Summary
 
-A browser quiz that shows 95 single-letter team logos in A to Z order, mixed across eight leagues.
+A browser quiz that shows 108 single-letter team logos in A to Z order, mixed across eight leagues.
 Players pick a team from an autocomplete box, pass, or buy a league hint, and a running score follows each move.
 
 It is a static single-page app built with React and Vite, with shadcn/ui components, Tailwind CSS
@@ -30,7 +30,7 @@ ships with the site as JSON. An unfinished round is kept in the browser's local 
 
 **Constraints**: No accounts, no personal information, no server; WCAG 2.2 AA; no public launch before a recorded rights decision
 
-**Scale/Scope**: 95 logos, 75 teams with logos, 191 teams in the autocomplete list, 3 screens
+**Scale/Scope**: 108 logos, 80 teams with logos, 191 teams in the autocomplete list, 3 screens
 
 ## Constitution Check
 
@@ -55,7 +55,7 @@ ships with the site as JSON. An unfinished round is kept in the browser's local 
 | TypeScript and type packages | Catches mistakes in catalog data and scoring before the game runs |
 | Vitest, jsdom, Testing Library, jest-dom, user-event | Principle IV requires automated tests; Vitest reuses the Vite setup |
 | Playwright, @axe-core/playwright | Tests real browsers, phone size, keyboard play and accessibility (SC-005, Principle III) |
-| Stored data: one unfinished round | Rounds are 95 logos long, and FR-027 requires resuming. It stays on the device and is deleted when the round ends. |
+| Stored data: one unfinished round | Rounds are 108 logos long, and FR-027 requires resuming. It stays on the device and is deleted when the round ends. |
 
 ## Project Structure
 
@@ -101,7 +101,7 @@ src/
 │   └── utils.ts          # Class name helper used by shadcn/ui
 ├── data/
 │   ├── teams.json        # All 191 teams and their short names
-│   └── logos.json        # The 95 quiz logos
+│   └── logos.json        # The 108 quiz logos
 ├── game/                 # Plain functions, no React
 │   ├── types.ts
 │   ├── rules.ts          # Point values and hint types

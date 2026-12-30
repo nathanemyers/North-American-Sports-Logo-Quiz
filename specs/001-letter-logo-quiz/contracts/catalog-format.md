@@ -1,6 +1,6 @@
 # Contract: Catalog Format
 
-Two JSON files in `src/data/` that the project owner can edit.
+Two JSON files in `src/data/`. The owner can edit `teams.json`. The review page (`npm run catalog`) writes `logos.json`, so do not edit that one by hand.
 
 ## `teams.json`
 
@@ -25,7 +25,7 @@ Two JSON files in `src/data/` that the project owner can edit.
     "id": "l-7f3a",
     "teamId": "nfl-green-bay-packers",
     "letter": "G",
-    "image": "l-7f3a.svg",
+    "image": "l-7f3a.webp",
     "description": "White letter G inside a green oval",
     "type": "primary",
     "source": "https://www.sportslogos.net/logos/view/dcy03myfhffbki5d7il3",
@@ -45,11 +45,11 @@ The catalog test fails if any of these is untrue:
 - `source` is a web address and `checkedOn` is a real date.
 - Every image file exists, and there are no unused image files.
 - `id` and `image` do not contain a team name or location.
-- `description` does not contain the team's name, nickname, location or any short name, in singular or plural form ("falcon" fails for the Falcons). Related words such as "flaming" for the Flames need a check by eye.
+- `description` does not contain the team's name, nickname, location or any short name, in singular or plural form ("falcon" fails for the Falcons). Names of three letters or fewer, such as "A's", must match as written. Related words such as "flaming" for the Flames need a check by eye.
 - `name` contains the `nickname` and the `location` when they are not empty.
 - Typing the full name, nickname or any short name finds the team.
-- The logos match the entries in [logo-inventory.csv](../logo-inventory.csv) whose status starts with `qualifies`. The expected number is counted from that file, not fixed at 95.
+- The logos are exactly the approved records in `catalog/logos.json`, which the review page saves. See the [logo catalog](../../002-logo-catalog/data-model.md).
 
 ## Removing a logo
 
-Delete its entry in `logos.json`, delete its image, and change its status in the inventory to `removed (owner decision)`. No code changes.
+Open the logo on the review page, enter a reason and choose **Remove**. It leaves `src/data/logos.json`, its image is deleted from `public/logos/`, and its record stays in `catalog/logos.json`. No code changes.

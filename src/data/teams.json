@@ -1,0 +1,2034 @@
+[
+  {
+    "id": "nfl-arizona-cardinals",
+    "league": "NFL",
+    "name": "Arizona Cardinals",
+    "location": "Arizona",
+    "nickname": "Cardinals",
+    "shortNames": [
+      "Cards",
+      "ARI"
+    ]
+  },
+  {
+    "id": "nfl-atlanta-falcons",
+    "league": "NFL",
+    "name": "Atlanta Falcons",
+    "location": "Atlanta",
+    "nickname": "Falcons",
+    "shortNames": [
+      "ATL"
+    ]
+  },
+  {
+    "id": "nfl-baltimore-ravens",
+    "league": "NFL",
+    "name": "Baltimore Ravens",
+    "location": "Baltimore",
+    "nickname": "Ravens",
+    "shortNames": [
+      "BAL"
+    ]
+  },
+  {
+    "id": "nfl-buffalo-bills",
+    "league": "NFL",
+    "name": "Buffalo Bills",
+    "location": "Buffalo",
+    "nickname": "Bills",
+    "shortNames": [
+      "BUF"
+    ]
+  },
+  {
+    "id": "nfl-carolina-panthers",
+    "league": "NFL",
+    "name": "Carolina Panthers",
+    "location": "Carolina",
+    "nickname": "Panthers",
+    "shortNames": [
+      "CAR"
+    ]
+  },
+  {
+    "id": "nfl-chicago-bears",
+    "league": "NFL",
+    "name": "Chicago Bears",
+    "location": "Chicago",
+    "nickname": "Bears",
+    "shortNames": [
+      "CHI"
+    ]
+  },
+  {
+    "id": "nfl-cincinnati-bengals",
+    "league": "NFL",
+    "name": "Cincinnati Bengals",
+    "location": "Cincinnati",
+    "nickname": "Bengals",
+    "shortNames": [
+      "Cincy",
+      "CIN"
+    ]
+  },
+  {
+    "id": "nfl-cleveland-browns",
+    "league": "NFL",
+    "name": "Cleveland Browns",
+    "location": "Cleveland",
+    "nickname": "Browns",
+    "shortNames": [
+      "CLE"
+    ]
+  },
+  {
+    "id": "nfl-dallas-cowboys",
+    "league": "NFL",
+    "name": "Dallas Cowboys",
+    "location": "Dallas",
+    "nickname": "Cowboys",
+    "shortNames": [
+      "DAL"
+    ]
+  },
+  {
+    "id": "nfl-denver-broncos",
+    "league": "NFL",
+    "name": "Denver Broncos",
+    "location": "Denver",
+    "nickname": "Broncos",
+    "shortNames": [
+      "DEN"
+    ]
+  },
+  {
+    "id": "nfl-detroit-lions",
+    "league": "NFL",
+    "name": "Detroit Lions",
+    "location": "Detroit",
+    "nickname": "Lions",
+    "shortNames": [
+      "DET"
+    ]
+  },
+  {
+    "id": "nfl-green-bay-packers",
+    "league": "NFL",
+    "name": "Green Bay Packers",
+    "location": "Green Bay",
+    "nickname": "Packers",
+    "shortNames": [
+      "GB",
+      "The Pack"
+    ]
+  },
+  {
+    "id": "nfl-houston-texans",
+    "league": "NFL",
+    "name": "Houston Texans",
+    "location": "Houston",
+    "nickname": "Texans",
+    "shortNames": [
+      "HOU"
+    ]
+  },
+  {
+    "id": "nfl-indianapolis-colts",
+    "league": "NFL",
+    "name": "Indianapolis Colts",
+    "location": "Indianapolis",
+    "nickname": "Colts",
+    "shortNames": [
+      "Indy",
+      "IND"
+    ]
+  },
+  {
+    "id": "nfl-jacksonville-jaguars",
+    "league": "NFL",
+    "name": "Jacksonville Jaguars",
+    "location": "Jacksonville",
+    "nickname": "Jaguars",
+    "shortNames": [
+      "Jags",
+      "JAX"
+    ]
+  },
+  {
+    "id": "nfl-kansas-city-chiefs",
+    "league": "NFL",
+    "name": "Kansas City Chiefs",
+    "location": "Kansas City",
+    "nickname": "Chiefs",
+    "shortNames": [
+      "KC"
+    ]
+  },
+  {
+    "id": "nfl-las-vegas-raiders",
+    "league": "NFL",
+    "name": "Las Vegas Raiders",
+    "location": "Las Vegas",
+    "nickname": "Raiders",
+    "shortNames": [
+      "LV",
+      "Vegas Raiders"
+    ]
+  },
+  {
+    "id": "nfl-los-angeles-chargers",
+    "league": "NFL",
+    "name": "Los Angeles Chargers",
+    "location": "Los Angeles",
+    "nickname": "Chargers",
+    "shortNames": [
+      "LA Chargers",
+      "LAC",
+      "Bolts"
+    ]
+  },
+  {
+    "id": "nfl-los-angeles-rams",
+    "league": "NFL",
+    "name": "Los Angeles Rams",
+    "location": "Los Angeles",
+    "nickname": "Rams",
+    "shortNames": [
+      "LA Rams",
+      "LAR"
+    ]
+  },
+  {
+    "id": "nfl-miami-dolphins",
+    "league": "NFL",
+    "name": "Miami Dolphins",
+    "location": "Miami",
+    "nickname": "Dolphins",
+    "shortNames": [
+      "Fins",
+      "MIA"
+    ]
+  },
+  {
+    "id": "nfl-minnesota-vikings",
+    "league": "NFL",
+    "name": "Minnesota Vikings",
+    "location": "Minnesota",
+    "nickname": "Vikings",
+    "shortNames": [
+      "Vikes",
+      "MIN"
+    ]
+  },
+  {
+    "id": "nfl-new-england-patriots",
+    "league": "NFL",
+    "name": "New England Patriots",
+    "location": "New England",
+    "nickname": "Patriots",
+    "shortNames": [
+      "Pats",
+      "NE"
+    ]
+  },
+  {
+    "id": "nfl-new-orleans-saints",
+    "league": "NFL",
+    "name": "New Orleans Saints",
+    "location": "New Orleans",
+    "nickname": "Saints",
+    "shortNames": [
+      "NO",
+      "NOLA"
+    ]
+  },
+  {
+    "id": "nfl-new-york-giants",
+    "league": "NFL",
+    "name": "New York Giants",
+    "location": "New York",
+    "nickname": "Giants",
+    "shortNames": [
+      "NY Giants",
+      "NYG"
+    ]
+  },
+  {
+    "id": "nfl-new-york-jets",
+    "league": "NFL",
+    "name": "New York Jets",
+    "location": "New York",
+    "nickname": "Jets",
+    "shortNames": [
+      "NY Jets",
+      "NYJ"
+    ]
+  },
+  {
+    "id": "nfl-philadelphia-eagles",
+    "league": "NFL",
+    "name": "Philadelphia Eagles",
+    "location": "Philadelphia",
+    "nickname": "Eagles",
+    "shortNames": [
+      "Philly",
+      "PHI"
+    ]
+  },
+  {
+    "id": "nfl-pittsburgh-steelers",
+    "league": "NFL",
+    "name": "Pittsburgh Steelers",
+    "location": "Pittsburgh",
+    "nickname": "Steelers",
+    "shortNames": [
+      "PIT"
+    ]
+  },
+  {
+    "id": "nfl-san-francisco-49ers",
+    "league": "NFL",
+    "name": "San Francisco 49ers",
+    "location": "San Francisco",
+    "nickname": "49ers",
+    "shortNames": [
+      "Niners",
+      "SF"
+    ]
+  },
+  {
+    "id": "nfl-seattle-seahawks",
+    "league": "NFL",
+    "name": "Seattle Seahawks",
+    "location": "Seattle",
+    "nickname": "Seahawks",
+    "shortNames": [
+      "Hawks",
+      "SEA"
+    ]
+  },
+  {
+    "id": "nfl-tampa-bay-buccaneers",
+    "league": "NFL",
+    "name": "Tampa Bay Buccaneers",
+    "location": "Tampa Bay",
+    "nickname": "Buccaneers",
+    "shortNames": [
+      "Bucs",
+      "TB"
+    ]
+  },
+  {
+    "id": "nfl-tennessee-titans",
+    "league": "NFL",
+    "name": "Tennessee Titans",
+    "location": "Tennessee",
+    "nickname": "Titans",
+    "shortNames": [
+      "TEN"
+    ]
+  },
+  {
+    "id": "nfl-washington-commanders",
+    "league": "NFL",
+    "name": "Washington Commanders",
+    "location": "Washington",
+    "nickname": "Commanders",
+    "shortNames": [
+      "WAS"
+    ]
+  },
+  {
+    "id": "nba-atlanta-hawks",
+    "league": "NBA",
+    "name": "Atlanta Hawks",
+    "location": "Atlanta",
+    "nickname": "Hawks",
+    "shortNames": [
+      "ATL"
+    ]
+  },
+  {
+    "id": "nba-boston-celtics",
+    "league": "NBA",
+    "name": "Boston Celtics",
+    "location": "Boston",
+    "nickname": "Celtics",
+    "shortNames": [
+      "Celts",
+      "BOS"
+    ]
+  },
+  {
+    "id": "nba-brooklyn-nets",
+    "league": "NBA",
+    "name": "Brooklyn Nets",
+    "location": "Brooklyn",
+    "nickname": "Nets",
+    "shortNames": [
+      "BKN"
+    ]
+  },
+  {
+    "id": "nba-charlotte-hornets",
+    "league": "NBA",
+    "name": "Charlotte Hornets",
+    "location": "Charlotte",
+    "nickname": "Hornets",
+    "shortNames": [
+      "CHA"
+    ]
+  },
+  {
+    "id": "nba-chicago-bulls",
+    "league": "NBA",
+    "name": "Chicago Bulls",
+    "location": "Chicago",
+    "nickname": "Bulls",
+    "shortNames": [
+      "CHI"
+    ]
+  },
+  {
+    "id": "nba-cleveland-cavaliers",
+    "league": "NBA",
+    "name": "Cleveland Cavaliers",
+    "location": "Cleveland",
+    "nickname": "Cavaliers",
+    "shortNames": [
+      "Cavs",
+      "CLE"
+    ]
+  },
+  {
+    "id": "nba-dallas-mavericks",
+    "league": "NBA",
+    "name": "Dallas Mavericks",
+    "location": "Dallas",
+    "nickname": "Mavericks",
+    "shortNames": [
+      "Mavs",
+      "DAL"
+    ]
+  },
+  {
+    "id": "nba-denver-nuggets",
+    "league": "NBA",
+    "name": "Denver Nuggets",
+    "location": "Denver",
+    "nickname": "Nuggets",
+    "shortNames": [
+      "Nugs",
+      "DEN"
+    ]
+  },
+  {
+    "id": "nba-detroit-pistons",
+    "league": "NBA",
+    "name": "Detroit Pistons",
+    "location": "Detroit",
+    "nickname": "Pistons",
+    "shortNames": [
+      "DET"
+    ]
+  },
+  {
+    "id": "nba-golden-state-warriors",
+    "league": "NBA",
+    "name": "Golden State Warriors",
+    "location": "Golden State",
+    "nickname": "Warriors",
+    "shortNames": [
+      "Dubs",
+      "GSW"
+    ]
+  },
+  {
+    "id": "nba-houston-rockets",
+    "league": "NBA",
+    "name": "Houston Rockets",
+    "location": "Houston",
+    "nickname": "Rockets",
+    "shortNames": [
+      "HOU"
+    ]
+  },
+  {
+    "id": "nba-indiana-pacers",
+    "league": "NBA",
+    "name": "Indiana Pacers",
+    "location": "Indiana",
+    "nickname": "Pacers",
+    "shortNames": [
+      "IND"
+    ]
+  },
+  {
+    "id": "nba-los-angeles-clippers",
+    "league": "NBA",
+    "name": "Los Angeles Clippers",
+    "location": "Los Angeles",
+    "nickname": "Clippers",
+    "shortNames": [
+      "LA Clippers",
+      "Clips",
+      "LAC"
+    ]
+  },
+  {
+    "id": "nba-los-angeles-lakers",
+    "league": "NBA",
+    "name": "Los Angeles Lakers",
+    "location": "Los Angeles",
+    "nickname": "Lakers",
+    "shortNames": [
+      "LA Lakers",
+      "LAL"
+    ]
+  },
+  {
+    "id": "nba-memphis-grizzlies",
+    "league": "NBA",
+    "name": "Memphis Grizzlies",
+    "location": "Memphis",
+    "nickname": "Grizzlies",
+    "shortNames": [
+      "Grizz",
+      "MEM"
+    ]
+  },
+  {
+    "id": "nba-miami-heat",
+    "league": "NBA",
+    "name": "Miami Heat",
+    "location": "Miami",
+    "nickname": "Heat",
+    "shortNames": [
+      "MIA"
+    ]
+  },
+  {
+    "id": "nba-milwaukee-bucks",
+    "league": "NBA",
+    "name": "Milwaukee Bucks",
+    "location": "Milwaukee",
+    "nickname": "Bucks",
+    "shortNames": [
+      "MIL"
+    ]
+  },
+  {
+    "id": "nba-minnesota-timberwolves",
+    "league": "NBA",
+    "name": "Minnesota Timberwolves",
+    "location": "Minnesota",
+    "nickname": "Timberwolves",
+    "shortNames": [
+      "T-Wolves",
+      "Wolves",
+      "MIN"
+    ]
+  },
+  {
+    "id": "nba-new-orleans-pelicans",
+    "league": "NBA",
+    "name": "New Orleans Pelicans",
+    "location": "New Orleans",
+    "nickname": "Pelicans",
+    "shortNames": [
+      "Pels",
+      "NOLA",
+      "NOP"
+    ]
+  },
+  {
+    "id": "nba-new-york-knicks",
+    "league": "NBA",
+    "name": "New York Knicks",
+    "location": "New York",
+    "nickname": "Knicks",
+    "shortNames": [
+      "Knickerbockers",
+      "NY Knicks",
+      "NYK"
+    ]
+  },
+  {
+    "id": "nba-oklahoma-city-thunder",
+    "league": "NBA",
+    "name": "Oklahoma City Thunder",
+    "location": "Oklahoma City",
+    "nickname": "Thunder",
+    "shortNames": [
+      "OKC"
+    ]
+  },
+  {
+    "id": "nba-orlando-magic",
+    "league": "NBA",
+    "name": "Orlando Magic",
+    "location": "Orlando",
+    "nickname": "Magic",
+    "shortNames": [
+      "ORL"
+    ]
+  },
+  {
+    "id": "nba-philadelphia-76ers",
+    "league": "NBA",
+    "name": "Philadelphia 76ers",
+    "location": "Philadelphia",
+    "nickname": "76ers",
+    "shortNames": [
+      "Sixers",
+      "Philly",
+      "PHI"
+    ]
+  },
+  {
+    "id": "nba-phoenix-suns",
+    "league": "NBA",
+    "name": "Phoenix Suns",
+    "location": "Phoenix",
+    "nickname": "Suns",
+    "shortNames": [
+      "PHX"
+    ]
+  },
+  {
+    "id": "nba-portland-trail-blazers",
+    "league": "NBA",
+    "name": "Portland Trail Blazers",
+    "location": "Portland",
+    "nickname": "Trail Blazers",
+    "shortNames": [
+      "Blazers",
+      "POR"
+    ]
+  },
+  {
+    "id": "nba-sacramento-kings",
+    "league": "NBA",
+    "name": "Sacramento Kings",
+    "location": "Sacramento",
+    "nickname": "Kings",
+    "shortNames": [
+      "SAC"
+    ]
+  },
+  {
+    "id": "nba-san-antonio-spurs",
+    "league": "NBA",
+    "name": "San Antonio Spurs",
+    "location": "San Antonio",
+    "nickname": "Spurs",
+    "shortNames": [
+      "SAS"
+    ]
+  },
+  {
+    "id": "nba-toronto-raptors",
+    "league": "NBA",
+    "name": "Toronto Raptors",
+    "location": "Toronto",
+    "nickname": "Raptors",
+    "shortNames": [
+      "Raps",
+      "TOR"
+    ]
+  },
+  {
+    "id": "nba-utah-jazz",
+    "league": "NBA",
+    "name": "Utah Jazz",
+    "location": "Utah",
+    "nickname": "Jazz",
+    "shortNames": [
+      "UTA"
+    ]
+  },
+  {
+    "id": "nba-washington-wizards",
+    "league": "NBA",
+    "name": "Washington Wizards",
+    "location": "Washington",
+    "nickname": "Wizards",
+    "shortNames": [
+      "Wiz",
+      "WAS"
+    ]
+  },
+  {
+    "id": "mlb-arizona-diamondbacks",
+    "league": "MLB",
+    "name": "Arizona Diamondbacks",
+    "location": "Arizona",
+    "nickname": "Diamondbacks",
+    "shortNames": [
+      "D-backs",
+      "ARI"
+    ]
+  },
+  {
+    "id": "mlb-athletics",
+    "league": "MLB",
+    "name": "Athletics",
+    "location": "",
+    "nickname": "Athletics",
+    "shortNames": [
+      "A's",
+      "ATH"
+    ]
+  },
+  {
+    "id": "mlb-atlanta-braves",
+    "league": "MLB",
+    "name": "Atlanta Braves",
+    "location": "Atlanta",
+    "nickname": "Braves",
+    "shortNames": [
+      "ATL"
+    ]
+  },
+  {
+    "id": "mlb-baltimore-orioles",
+    "league": "MLB",
+    "name": "Baltimore Orioles",
+    "location": "Baltimore",
+    "nickname": "Orioles",
+    "shortNames": [
+      "O's",
+      "BAL"
+    ]
+  },
+  {
+    "id": "mlb-boston-red-sox",
+    "league": "MLB",
+    "name": "Boston Red Sox",
+    "location": "Boston",
+    "nickname": "Red Sox",
+    "shortNames": [
+      "BoSox",
+      "BOS"
+    ]
+  },
+  {
+    "id": "mlb-chicago-cubs",
+    "league": "MLB",
+    "name": "Chicago Cubs",
+    "location": "Chicago",
+    "nickname": "Cubs",
+    "shortNames": [
+      "Cubbies",
+      "CHC"
+    ]
+  },
+  {
+    "id": "mlb-chicago-white-sox",
+    "league": "MLB",
+    "name": "Chicago White Sox",
+    "location": "Chicago",
+    "nickname": "White Sox",
+    "shortNames": [
+      "ChiSox",
+      "CWS"
+    ]
+  },
+  {
+    "id": "mlb-cincinnati-reds",
+    "league": "MLB",
+    "name": "Cincinnati Reds",
+    "location": "Cincinnati",
+    "nickname": "Reds",
+    "shortNames": [
+      "Cincy",
+      "CIN"
+    ]
+  },
+  {
+    "id": "mlb-cleveland-guardians",
+    "league": "MLB",
+    "name": "Cleveland Guardians",
+    "location": "Cleveland",
+    "nickname": "Guardians",
+    "shortNames": [
+      "Guards",
+      "CLE"
+    ]
+  },
+  {
+    "id": "mlb-colorado-rockies",
+    "league": "MLB",
+    "name": "Colorado Rockies",
+    "location": "Colorado",
+    "nickname": "Rockies",
+    "shortNames": [
+      "Rox",
+      "COL"
+    ]
+  },
+  {
+    "id": "mlb-detroit-tigers",
+    "league": "MLB",
+    "name": "Detroit Tigers",
+    "location": "Detroit",
+    "nickname": "Tigers",
+    "shortNames": [
+      "DET"
+    ]
+  },
+  {
+    "id": "mlb-houston-astros",
+    "league": "MLB",
+    "name": "Houston Astros",
+    "location": "Houston",
+    "nickname": "Astros",
+    "shortNames": [
+      "Stros",
+      "HOU"
+    ]
+  },
+  {
+    "id": "mlb-kansas-city-royals",
+    "league": "MLB",
+    "name": "Kansas City Royals",
+    "location": "Kansas City",
+    "nickname": "Royals",
+    "shortNames": [
+      "KC"
+    ]
+  },
+  {
+    "id": "mlb-los-angeles-angels",
+    "league": "MLB",
+    "name": "Los Angeles Angels",
+    "location": "Los Angeles",
+    "nickname": "Angels",
+    "shortNames": [
+      "LA Angels",
+      "Halos",
+      "LAA"
+    ]
+  },
+  {
+    "id": "mlb-los-angeles-dodgers",
+    "league": "MLB",
+    "name": "Los Angeles Dodgers",
+    "location": "Los Angeles",
+    "nickname": "Dodgers",
+    "shortNames": [
+      "LA Dodgers",
+      "LAD"
+    ]
+  },
+  {
+    "id": "mlb-miami-marlins",
+    "league": "MLB",
+    "name": "Miami Marlins",
+    "location": "Miami",
+    "nickname": "Marlins",
+    "shortNames": [
+      "Fish",
+      "MIA"
+    ]
+  },
+  {
+    "id": "mlb-milwaukee-brewers",
+    "league": "MLB",
+    "name": "Milwaukee Brewers",
+    "location": "Milwaukee",
+    "nickname": "Brewers",
+    "shortNames": [
+      "Brew Crew",
+      "MIL"
+    ]
+  },
+  {
+    "id": "mlb-minnesota-twins",
+    "league": "MLB",
+    "name": "Minnesota Twins",
+    "location": "Minnesota",
+    "nickname": "Twins",
+    "shortNames": [
+      "MIN"
+    ]
+  },
+  {
+    "id": "mlb-new-york-mets",
+    "league": "MLB",
+    "name": "New York Mets",
+    "location": "New York",
+    "nickname": "Mets",
+    "shortNames": [
+      "NY Mets",
+      "NYM"
+    ]
+  },
+  {
+    "id": "mlb-new-york-yankees",
+    "league": "MLB",
+    "name": "New York Yankees",
+    "location": "New York",
+    "nickname": "Yankees",
+    "shortNames": [
+      "Yanks",
+      "NY Yankees",
+      "NYY"
+    ]
+  },
+  {
+    "id": "mlb-philadelphia-phillies",
+    "league": "MLB",
+    "name": "Philadelphia Phillies",
+    "location": "Philadelphia",
+    "nickname": "Phillies",
+    "shortNames": [
+      "Phils",
+      "Philly",
+      "PHI"
+    ]
+  },
+  {
+    "id": "mlb-pittsburgh-pirates",
+    "league": "MLB",
+    "name": "Pittsburgh Pirates",
+    "location": "Pittsburgh",
+    "nickname": "Pirates",
+    "shortNames": [
+      "Bucs",
+      "PIT"
+    ]
+  },
+  {
+    "id": "mlb-san-diego-padres",
+    "league": "MLB",
+    "name": "San Diego Padres",
+    "location": "San Diego",
+    "nickname": "Padres",
+    "shortNames": [
+      "Pads",
+      "SD"
+    ]
+  },
+  {
+    "id": "mlb-san-francisco-giants",
+    "league": "MLB",
+    "name": "San Francisco Giants",
+    "location": "San Francisco",
+    "nickname": "Giants",
+    "shortNames": [
+      "SF"
+    ]
+  },
+  {
+    "id": "mlb-seattle-mariners",
+    "league": "MLB",
+    "name": "Seattle Mariners",
+    "location": "Seattle",
+    "nickname": "Mariners",
+    "shortNames": [
+      "M's",
+      "SEA"
+    ]
+  },
+  {
+    "id": "mlb-st-louis-cardinals",
+    "league": "MLB",
+    "name": "St. Louis Cardinals",
+    "location": "St. Louis",
+    "nickname": "Cardinals",
+    "shortNames": [
+      "Cards",
+      "Saint Louis",
+      "STL"
+    ]
+  },
+  {
+    "id": "mlb-tampa-bay-rays",
+    "league": "MLB",
+    "name": "Tampa Bay Rays",
+    "location": "Tampa Bay",
+    "nickname": "Rays",
+    "shortNames": [
+      "TB"
+    ]
+  },
+  {
+    "id": "mlb-texas-rangers",
+    "league": "MLB",
+    "name": "Texas Rangers",
+    "location": "Texas",
+    "nickname": "Rangers",
+    "shortNames": [
+      "TEX"
+    ]
+  },
+  {
+    "id": "mlb-toronto-blue-jays",
+    "league": "MLB",
+    "name": "Toronto Blue Jays",
+    "location": "Toronto",
+    "nickname": "Blue Jays",
+    "shortNames": [
+      "Jays",
+      "TOR"
+    ]
+  },
+  {
+    "id": "mlb-washington-nationals",
+    "league": "MLB",
+    "name": "Washington Nationals",
+    "location": "Washington",
+    "nickname": "Nationals",
+    "shortNames": [
+      "Nats",
+      "WSH"
+    ]
+  },
+  {
+    "id": "nhl-anaheim-ducks",
+    "league": "NHL",
+    "name": "Anaheim Ducks",
+    "location": "Anaheim",
+    "nickname": "Ducks",
+    "shortNames": [
+      "ANA"
+    ]
+  },
+  {
+    "id": "nhl-boston-bruins",
+    "league": "NHL",
+    "name": "Boston Bruins",
+    "location": "Boston",
+    "nickname": "Bruins",
+    "shortNames": [
+      "B's",
+      "BOS"
+    ]
+  },
+  {
+    "id": "nhl-buffalo-sabres",
+    "league": "NHL",
+    "name": "Buffalo Sabres",
+    "location": "Buffalo",
+    "nickname": "Sabres",
+    "shortNames": [
+      "BUF"
+    ]
+  },
+  {
+    "id": "nhl-calgary-flames",
+    "league": "NHL",
+    "name": "Calgary Flames",
+    "location": "Calgary",
+    "nickname": "Flames",
+    "shortNames": [
+      "CGY"
+    ]
+  },
+  {
+    "id": "nhl-carolina-hurricanes",
+    "league": "NHL",
+    "name": "Carolina Hurricanes",
+    "location": "Carolina",
+    "nickname": "Hurricanes",
+    "shortNames": [
+      "Canes",
+      "CAR"
+    ]
+  },
+  {
+    "id": "nhl-chicago-blackhawks",
+    "league": "NHL",
+    "name": "Chicago Blackhawks",
+    "location": "Chicago",
+    "nickname": "Blackhawks",
+    "shortNames": [
+      "Hawks",
+      "CHI"
+    ]
+  },
+  {
+    "id": "nhl-colorado-avalanche",
+    "league": "NHL",
+    "name": "Colorado Avalanche",
+    "location": "Colorado",
+    "nickname": "Avalanche",
+    "shortNames": [
+      "Avs",
+      "COL"
+    ]
+  },
+  {
+    "id": "nhl-columbus-blue-jackets",
+    "league": "NHL",
+    "name": "Columbus Blue Jackets",
+    "location": "Columbus",
+    "nickname": "Blue Jackets",
+    "shortNames": [
+      "Jackets",
+      "CBJ"
+    ]
+  },
+  {
+    "id": "nhl-dallas-stars",
+    "league": "NHL",
+    "name": "Dallas Stars",
+    "location": "Dallas",
+    "nickname": "Stars",
+    "shortNames": [
+      "DAL"
+    ]
+  },
+  {
+    "id": "nhl-detroit-red-wings",
+    "league": "NHL",
+    "name": "Detroit Red Wings",
+    "location": "Detroit",
+    "nickname": "Red Wings",
+    "shortNames": [
+      "Wings",
+      "DET"
+    ]
+  },
+  {
+    "id": "nhl-edmonton-oilers",
+    "league": "NHL",
+    "name": "Edmonton Oilers",
+    "location": "Edmonton",
+    "nickname": "Oilers",
+    "shortNames": [
+      "EDM"
+    ]
+  },
+  {
+    "id": "nhl-florida-panthers",
+    "league": "NHL",
+    "name": "Florida Panthers",
+    "location": "Florida",
+    "nickname": "Panthers",
+    "shortNames": [
+      "Cats",
+      "FLA"
+    ]
+  },
+  {
+    "id": "nhl-los-angeles-kings",
+    "league": "NHL",
+    "name": "Los Angeles Kings",
+    "location": "Los Angeles",
+    "nickname": "Kings",
+    "shortNames": [
+      "LA Kings",
+      "LAK"
+    ]
+  },
+  {
+    "id": "nhl-minnesota-wild",
+    "league": "NHL",
+    "name": "Minnesota Wild",
+    "location": "Minnesota",
+    "nickname": "Wild",
+    "shortNames": [
+      "MIN"
+    ]
+  },
+  {
+    "id": "nhl-montreal-canadiens",
+    "league": "NHL",
+    "name": "Montréal Canadiens",
+    "location": "Montréal",
+    "nickname": "Canadiens",
+    "shortNames": [
+      "Habs",
+      "MTL"
+    ]
+  },
+  {
+    "id": "nhl-nashville-predators",
+    "league": "NHL",
+    "name": "Nashville Predators",
+    "location": "Nashville",
+    "nickname": "Predators",
+    "shortNames": [
+      "Preds",
+      "NSH"
+    ]
+  },
+  {
+    "id": "nhl-new-jersey-devils",
+    "league": "NHL",
+    "name": "New Jersey Devils",
+    "location": "New Jersey",
+    "nickname": "Devils",
+    "shortNames": [
+      "NJ",
+      "NJD"
+    ]
+  },
+  {
+    "id": "nhl-new-york-islanders",
+    "league": "NHL",
+    "name": "New York Islanders",
+    "location": "New York",
+    "nickname": "Islanders",
+    "shortNames": [
+      "Isles",
+      "NY Islanders",
+      "NYI"
+    ]
+  },
+  {
+    "id": "nhl-new-york-rangers",
+    "league": "NHL",
+    "name": "New York Rangers",
+    "location": "New York",
+    "nickname": "Rangers",
+    "shortNames": [
+      "NY Rangers",
+      "NYR"
+    ]
+  },
+  {
+    "id": "nhl-ottawa-senators",
+    "league": "NHL",
+    "name": "Ottawa Senators",
+    "location": "Ottawa",
+    "nickname": "Senators",
+    "shortNames": [
+      "Sens",
+      "OTT"
+    ]
+  },
+  {
+    "id": "nhl-philadelphia-flyers",
+    "league": "NHL",
+    "name": "Philadelphia Flyers",
+    "location": "Philadelphia",
+    "nickname": "Flyers",
+    "shortNames": [
+      "Philly",
+      "PHI"
+    ]
+  },
+  {
+    "id": "nhl-pittsburgh-penguins",
+    "league": "NHL",
+    "name": "Pittsburgh Penguins",
+    "location": "Pittsburgh",
+    "nickname": "Penguins",
+    "shortNames": [
+      "Pens",
+      "PIT"
+    ]
+  },
+  {
+    "id": "nhl-san-jose-sharks",
+    "league": "NHL",
+    "name": "San Jose Sharks",
+    "location": "San Jose",
+    "nickname": "Sharks",
+    "shortNames": [
+      "SJ",
+      "SJS"
+    ]
+  },
+  {
+    "id": "nhl-seattle-kraken",
+    "league": "NHL",
+    "name": "Seattle Kraken",
+    "location": "Seattle",
+    "nickname": "Kraken",
+    "shortNames": [
+      "SEA"
+    ]
+  },
+  {
+    "id": "nhl-st-louis-blues",
+    "league": "NHL",
+    "name": "St. Louis Blues",
+    "location": "St. Louis",
+    "nickname": "Blues",
+    "shortNames": [
+      "Saint Louis",
+      "STL"
+    ]
+  },
+  {
+    "id": "nhl-tampa-bay-lightning",
+    "league": "NHL",
+    "name": "Tampa Bay Lightning",
+    "location": "Tampa Bay",
+    "nickname": "Lightning",
+    "shortNames": [
+      "Bolts",
+      "TBL"
+    ]
+  },
+  {
+    "id": "nhl-toronto-maple-leafs",
+    "league": "NHL",
+    "name": "Toronto Maple Leafs",
+    "location": "Toronto",
+    "nickname": "Maple Leafs",
+    "shortNames": [
+      "Leafs",
+      "TOR"
+    ]
+  },
+  {
+    "id": "nhl-utah-mammoth",
+    "league": "NHL",
+    "name": "Utah Mammoth",
+    "location": "Utah",
+    "nickname": "Mammoth",
+    "shortNames": [
+      "UTA"
+    ]
+  },
+  {
+    "id": "nhl-vancouver-canucks",
+    "league": "NHL",
+    "name": "Vancouver Canucks",
+    "location": "Vancouver",
+    "nickname": "Canucks",
+    "shortNames": [
+      "Nucks",
+      "VAN"
+    ]
+  },
+  {
+    "id": "nhl-vegas-golden-knights",
+    "league": "NHL",
+    "name": "Vegas Golden Knights",
+    "location": "Vegas",
+    "nickname": "Golden Knights",
+    "shortNames": [
+      "Knights",
+      "Las Vegas",
+      "VGK"
+    ]
+  },
+  {
+    "id": "nhl-washington-capitals",
+    "league": "NHL",
+    "name": "Washington Capitals",
+    "location": "Washington",
+    "nickname": "Capitals",
+    "shortNames": [
+      "Caps",
+      "WSH"
+    ]
+  },
+  {
+    "id": "nhl-winnipeg-jets",
+    "league": "NHL",
+    "name": "Winnipeg Jets",
+    "location": "Winnipeg",
+    "nickname": "Jets",
+    "shortNames": [
+      "WPG"
+    ]
+  },
+  {
+    "id": "mls-atlanta-united-fc",
+    "league": "MLS",
+    "name": "Atlanta United FC",
+    "location": "Atlanta",
+    "nickname": "United",
+    "shortNames": [
+      "ATL UTD"
+    ]
+  },
+  {
+    "id": "mls-austin-fc",
+    "league": "MLS",
+    "name": "Austin FC",
+    "location": "Austin",
+    "nickname": "",
+    "shortNames": [
+      "ATX"
+    ]
+  },
+  {
+    "id": "mls-charlotte-fc",
+    "league": "MLS",
+    "name": "Charlotte FC",
+    "location": "Charlotte",
+    "nickname": "",
+    "shortNames": [
+      "CLT"
+    ]
+  },
+  {
+    "id": "mls-chicago-fire",
+    "league": "MLS",
+    "name": "Chicago Fire",
+    "location": "Chicago",
+    "nickname": "Fire",
+    "shortNames": [
+      "Chicago Fire FC",
+      "CHI"
+    ]
+  },
+  {
+    "id": "mls-colorado-rapids",
+    "league": "MLS",
+    "name": "Colorado Rapids",
+    "location": "Colorado",
+    "nickname": "Rapids",
+    "shortNames": [
+      "COL"
+    ]
+  },
+  {
+    "id": "mls-columbus-crew",
+    "league": "MLS",
+    "name": "Columbus Crew",
+    "location": "Columbus",
+    "nickname": "Crew",
+    "shortNames": [
+      "CLB"
+    ]
+  },
+  {
+    "id": "mls-dc-united",
+    "league": "MLS",
+    "name": "D.C. United",
+    "location": "D.C.",
+    "nickname": "United",
+    "shortNames": [
+      "DCU",
+      "Washington DC"
+    ]
+  },
+  {
+    "id": "mls-fc-dallas",
+    "league": "MLS",
+    "name": "FC Dallas",
+    "location": "Dallas",
+    "nickname": "",
+    "shortNames": [
+      "FCD"
+    ]
+  },
+  {
+    "id": "mls-fc-cincinnati",
+    "league": "MLS",
+    "name": "FC Cincinnati",
+    "location": "Cincinnati",
+    "nickname": "",
+    "shortNames": [
+      "Cincy",
+      "FCC"
+    ]
+  },
+  {
+    "id": "mls-houston-dynamo-fc",
+    "league": "MLS",
+    "name": "Houston Dynamo FC",
+    "location": "Houston",
+    "nickname": "Dynamo",
+    "shortNames": [
+      "HOU"
+    ]
+  },
+  {
+    "id": "mls-inter-miami-cf",
+    "league": "MLS",
+    "name": "Inter Miami CF",
+    "location": "Miami",
+    "nickname": "Inter",
+    "shortNames": [
+      "IMCF",
+      "MIA"
+    ]
+  },
+  {
+    "id": "mls-los-angeles-fc",
+    "league": "MLS",
+    "name": "Los Angeles FC",
+    "location": "Los Angeles",
+    "nickname": "",
+    "shortNames": [
+      "LAFC"
+    ]
+  },
+  {
+    "id": "mls-los-angeles-galaxy",
+    "league": "MLS",
+    "name": "Los Angeles Galaxy",
+    "location": "Los Angeles",
+    "nickname": "Galaxy",
+    "shortNames": [
+      "LA Galaxy",
+      "LAG"
+    ]
+  },
+  {
+    "id": "mls-minnesota-united-fc",
+    "league": "MLS",
+    "name": "Minnesota United FC",
+    "location": "Minnesota",
+    "nickname": "United",
+    "shortNames": [
+      "Loons",
+      "MNUFC"
+    ]
+  },
+  {
+    "id": "mls-cf-montreal",
+    "league": "MLS",
+    "name": "CF Montreal",
+    "location": "Montreal",
+    "nickname": "",
+    "shortNames": [
+      "CFM",
+      "CF Montréal",
+      "Impact"
+    ]
+  },
+  {
+    "id": "mls-nashville-sc",
+    "league": "MLS",
+    "name": "Nashville SC",
+    "location": "Nashville",
+    "nickname": "",
+    "shortNames": [
+      "NSH"
+    ]
+  },
+  {
+    "id": "mls-new-england-revolution",
+    "league": "MLS",
+    "name": "New England Revolution",
+    "location": "New England",
+    "nickname": "Revolution",
+    "shortNames": [
+      "Revs",
+      "NE"
+    ]
+  },
+  {
+    "id": "mls-new-york-red-bulls",
+    "league": "MLS",
+    "name": "New York Red Bulls",
+    "location": "New York",
+    "nickname": "Red Bulls",
+    "shortNames": [
+      "NY Red Bulls",
+      "NYRB",
+      "RBNY"
+    ]
+  },
+  {
+    "id": "mls-new-york-city-fc",
+    "league": "MLS",
+    "name": "New York City FC",
+    "location": "New York City",
+    "nickname": "",
+    "shortNames": [
+      "NYCFC"
+    ]
+  },
+  {
+    "id": "mls-orlando-city-sc",
+    "league": "MLS",
+    "name": "Orlando City SC",
+    "location": "Orlando",
+    "nickname": "City",
+    "shortNames": [
+      "ORL"
+    ]
+  },
+  {
+    "id": "mls-philadelphia-union",
+    "league": "MLS",
+    "name": "Philadelphia Union",
+    "location": "Philadelphia",
+    "nickname": "Union",
+    "shortNames": [
+      "Philly",
+      "PHI"
+    ]
+  },
+  {
+    "id": "mls-portland-timbers",
+    "league": "MLS",
+    "name": "Portland Timbers",
+    "location": "Portland",
+    "nickname": "Timbers",
+    "shortNames": [
+      "POR"
+    ]
+  },
+  {
+    "id": "mls-real-salt-lake",
+    "league": "MLS",
+    "name": "Real Salt Lake",
+    "location": "Salt Lake",
+    "nickname": "Real",
+    "shortNames": [
+      "RSL"
+    ]
+  },
+  {
+    "id": "mls-san-diego-fc",
+    "league": "MLS",
+    "name": "San Diego FC",
+    "location": "San Diego",
+    "nickname": "",
+    "shortNames": [
+      "SDFC"
+    ]
+  },
+  {
+    "id": "mls-san-jose-earthquakes",
+    "league": "MLS",
+    "name": "San Jose Earthquakes",
+    "location": "San Jose",
+    "nickname": "Earthquakes",
+    "shortNames": [
+      "Quakes",
+      "SJ"
+    ]
+  },
+  {
+    "id": "mls-seattle-sounders-fc",
+    "league": "MLS",
+    "name": "Seattle Sounders FC",
+    "location": "Seattle",
+    "nickname": "Sounders",
+    "shortNames": [
+      "SEA"
+    ]
+  },
+  {
+    "id": "mls-sporting-kansas-city",
+    "league": "MLS",
+    "name": "Sporting Kansas City",
+    "location": "Kansas City",
+    "nickname": "Sporting",
+    "shortNames": [
+      "Sporting KC",
+      "SKC",
+      "KC"
+    ]
+  },
+  {
+    "id": "mls-st-louis-city-sc",
+    "league": "MLS",
+    "name": "St Louis City SC",
+    "location": "St Louis",
+    "nickname": "City",
+    "shortNames": [
+      "STL",
+      "Saint Louis"
+    ]
+  },
+  {
+    "id": "mls-toronto-fc",
+    "league": "MLS",
+    "name": "Toronto FC",
+    "location": "Toronto",
+    "nickname": "",
+    "shortNames": [
+      "TFC"
+    ]
+  },
+  {
+    "id": "mls-vancouver-whitecaps-fc",
+    "league": "MLS",
+    "name": "Vancouver Whitecaps FC",
+    "location": "Vancouver",
+    "nickname": "Whitecaps",
+    "shortNames": [
+      "Caps",
+      "VAN"
+    ]
+  },
+  {
+    "id": "wnba-atlanta-dream",
+    "league": "WNBA",
+    "name": "Atlanta Dream",
+    "location": "Atlanta",
+    "nickname": "Dream",
+    "shortNames": [
+      "ATL"
+    ]
+  },
+  {
+    "id": "wnba-chicago-sky",
+    "league": "WNBA",
+    "name": "Chicago Sky",
+    "location": "Chicago",
+    "nickname": "Sky",
+    "shortNames": [
+      "CHI"
+    ]
+  },
+  {
+    "id": "wnba-cleveland-sirens",
+    "league": "WNBA",
+    "name": "Cleveland Sirens",
+    "location": "Cleveland",
+    "nickname": "Sirens",
+    "shortNames": [
+      "CLE"
+    ]
+  },
+  {
+    "id": "wnba-dallas-wings",
+    "league": "WNBA",
+    "name": "Dallas Wings",
+    "location": "Dallas",
+    "nickname": "Wings",
+    "shortNames": [
+      "DAL"
+    ]
+  },
+  {
+    "id": "wnba-golden-state-valkyries",
+    "league": "WNBA",
+    "name": "Golden State Valkyries",
+    "location": "Golden State",
+    "nickname": "Valkyries",
+    "shortNames": [
+      "Valks",
+      "GSV"
+    ]
+  },
+  {
+    "id": "wnba-houston-comets",
+    "league": "WNBA",
+    "name": "Houston Comets",
+    "location": "Houston",
+    "nickname": "Comets",
+    "shortNames": [
+      "HOU"
+    ]
+  },
+  {
+    "id": "wnba-indiana-fever",
+    "league": "WNBA",
+    "name": "Indiana Fever",
+    "location": "Indiana",
+    "nickname": "Fever",
+    "shortNames": [
+      "IND"
+    ]
+  },
+  {
+    "id": "wnba-las-vegas-aces",
+    "league": "WNBA",
+    "name": "Las Vegas Aces",
+    "location": "Las Vegas",
+    "nickname": "Aces",
+    "shortNames": [
+      "LV",
+      "Vegas Aces"
+    ]
+  },
+  {
+    "id": "wnba-los-angeles-sparks",
+    "league": "WNBA",
+    "name": "Los Angeles Sparks",
+    "location": "Los Angeles",
+    "nickname": "Sparks",
+    "shortNames": [
+      "LA Sparks",
+      "LAS"
+    ]
+  },
+  {
+    "id": "wnba-minnesota-lynx",
+    "league": "WNBA",
+    "name": "Minnesota Lynx",
+    "location": "Minnesota",
+    "nickname": "Lynx",
+    "shortNames": [
+      "MIN"
+    ]
+  },
+  {
+    "id": "wnba-new-york-liberty",
+    "league": "WNBA",
+    "name": "New York Liberty",
+    "location": "New York",
+    "nickname": "Liberty",
+    "shortNames": [
+      "NY Liberty",
+      "Libs",
+      "NYL"
+    ]
+  },
+  {
+    "id": "wnba-phoenix-mercury",
+    "league": "WNBA",
+    "name": "Phoenix Mercury",
+    "location": "Phoenix",
+    "nickname": "Mercury",
+    "shortNames": [
+      "Merc",
+      "PHX"
+    ]
+  },
+  {
+    "id": "wnba-portland-fire",
+    "league": "WNBA",
+    "name": "Portland Fire",
+    "location": "Portland",
+    "nickname": "Fire",
+    "shortNames": [
+      "POR"
+    ]
+  },
+  {
+    "id": "wnba-seattle-storm",
+    "league": "WNBA",
+    "name": "Seattle Storm",
+    "location": "Seattle",
+    "nickname": "Storm",
+    "shortNames": [
+      "SEA"
+    ]
+  },
+  {
+    "id": "wnba-toronto-tempo",
+    "league": "WNBA",
+    "name": "Toronto Tempo",
+    "location": "Toronto",
+    "nickname": "Tempo",
+    "shortNames": [
+      "TOR"
+    ]
+  },
+  {
+    "id": "wnba-washington-mystics",
+    "league": "WNBA",
+    "name": "Washington Mystics",
+    "location": "Washington",
+    "nickname": "Mystics",
+    "shortNames": [
+      "WAS"
+    ]
+  },
+  {
+    "id": "cfl-bc-lions",
+    "league": "CFL",
+    "name": "BC Lions",
+    "location": "BC",
+    "nickname": "Lions",
+    "shortNames": [
+      "British Columbia"
+    ]
+  },
+  {
+    "id": "cfl-calgary-stampeders",
+    "league": "CFL",
+    "name": "Calgary Stampeders",
+    "location": "Calgary",
+    "nickname": "Stampeders",
+    "shortNames": [
+      "Stamps",
+      "CGY"
+    ]
+  },
+  {
+    "id": "cfl-edmonton-elks",
+    "league": "CFL",
+    "name": "Edmonton Elks",
+    "location": "Edmonton",
+    "nickname": "Elks",
+    "shortNames": [
+      "EDM"
+    ]
+  },
+  {
+    "id": "cfl-hamilton-tiger-cats",
+    "league": "CFL",
+    "name": "Hamilton Tiger-Cats",
+    "location": "Hamilton",
+    "nickname": "Tiger-Cats",
+    "shortNames": [
+      "Ticats",
+      "HAM"
+    ]
+  },
+  {
+    "id": "cfl-montreal-alouettes",
+    "league": "CFL",
+    "name": "Montréal Alouettes",
+    "location": "Montréal",
+    "nickname": "Alouettes",
+    "shortNames": [
+      "Als",
+      "MTL"
+    ]
+  },
+  {
+    "id": "cfl-ottawa-redblacks",
+    "league": "CFL",
+    "name": "Ottawa RedBlacks",
+    "location": "Ottawa",
+    "nickname": "RedBlacks",
+    "shortNames": [
+      "OTT"
+    ]
+  },
+  {
+    "id": "cfl-saskatchewan-roughriders",
+    "league": "CFL",
+    "name": "Saskatchewan Roughriders",
+    "location": "Saskatchewan",
+    "nickname": "Roughriders",
+    "shortNames": [
+      "Riders",
+      "SSK"
+    ]
+  },
+  {
+    "id": "cfl-toronto-argonauts",
+    "league": "CFL",
+    "name": "Toronto Argonauts",
+    "location": "Toronto",
+    "nickname": "Argonauts",
+    "shortNames": [
+      "Argos",
+      "TOR"
+    ]
+  },
+  {
+    "id": "cfl-winnipeg-blue-bombers",
+    "league": "CFL",
+    "name": "Winnipeg Blue Bombers",
+    "location": "Winnipeg",
+    "nickname": "Blue Bombers",
+    "shortNames": [
+      "Bombers",
+      "WPG"
+    ]
+  },
+  {
+    "id": "pwhl-boston-fleet",
+    "league": "PWHL",
+    "name": "Boston Fleet",
+    "location": "Boston",
+    "nickname": "Fleet",
+    "shortNames": [
+      "BOS"
+    ]
+  },
+  {
+    "id": "pwhl-detroit-clutch",
+    "league": "PWHL",
+    "name": "Detroit Clutch",
+    "location": "Detroit",
+    "nickname": "Clutch",
+    "shortNames": [
+      "DET"
+    ]
+  },
+  {
+    "id": "pwhl-hamilton-havoc",
+    "league": "PWHL",
+    "name": "Hamilton Havoc",
+    "location": "Hamilton",
+    "nickname": "Havoc",
+    "shortNames": [
+      "HAM"
+    ]
+  },
+  {
+    "id": "pwhl-minnesota-frost",
+    "league": "PWHL",
+    "name": "Minnesota Frost",
+    "location": "Minnesota",
+    "nickname": "Frost",
+    "shortNames": [
+      "MIN"
+    ]
+  },
+  {
+    "id": "pwhl-montreal-victoire",
+    "league": "PWHL",
+    "name": "Montréal Victoire",
+    "location": "Montréal",
+    "nickname": "Victoire",
+    "shortNames": [
+      "MTL"
+    ]
+  },
+  {
+    "id": "pwhl-new-york-sirens",
+    "league": "PWHL",
+    "name": "New York Sirens",
+    "location": "New York",
+    "nickname": "Sirens",
+    "shortNames": [
+      "NY Sirens",
+      "NYS"
+    ]
+  },
+  {
+    "id": "pwhl-ottawa-charge",
+    "league": "PWHL",
+    "name": "Ottawa Charge",
+    "location": "Ottawa",
+    "nickname": "Charge",
+    "shortNames": [
+      "OTT"
+    ]
+  },
+  {
+    "id": "pwhl-san-jose-sea-lions",
+    "league": "PWHL",
+    "name": "San Jose Sea Lions",
+    "location": "San Jose",
+    "nickname": "Sea Lions",
+    "shortNames": [
+      "SJ"
+    ]
+  },
+  {
+    "id": "pwhl-seattle-torrent",
+    "league": "PWHL",
+    "name": "Seattle Torrent",
+    "location": "Seattle",
+    "nickname": "Torrent",
+    "shortNames": [
+      "SEA"
+    ]
+  },
+  {
+    "id": "pwhl-toronto-sceptres",
+    "league": "PWHL",
+    "name": "Toronto Sceptres",
+    "location": "Toronto",
+    "nickname": "Sceptres",
+    "shortNames": [
+      "TOR"
+    ]
+  },
+  {
+    "id": "pwhl-vancouver-goldeneyes",
+    "league": "PWHL",
+    "name": "Vancouver Goldeneyes",
+    "location": "Vancouver",
+    "nickname": "Goldeneyes",
+    "shortNames": [
+      "VAN"
+    ]
+  },
+  {
+    "id": "pwhl-vegas-vanguards",
+    "league": "PWHL",
+    "name": "Vegas Vanguards",
+    "location": "Vegas",
+    "nickname": "Vanguards",
+    "shortNames": [
+      "Las Vegas",
+      "VGS"
+    ]
+  }
+]

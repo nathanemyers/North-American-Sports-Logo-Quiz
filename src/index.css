@@ -1,4 +1,5 @@
-@import "tailwindcss";
+/* Only src/ is searched for class names, so the review page stays out of the public site. */
+@import "tailwindcss" source(".");
 @import "tw-animate-css";
 /* ejected from shadcn@4.24.1 */
 @theme inline {
