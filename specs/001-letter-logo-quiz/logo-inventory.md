@@ -4,6 +4,8 @@
 **Feature**: [spec.md](spec.md)
 **Data**: [logo-inventory.csv](logo-inventory.csv)
 
+> This is the record of the first review and is no longer updated. The current records are in `catalog/logos.json`, shown by `npm run catalog`.
+
 ## Totals
 
 | League | Teams listed | Teams that qualify | Qualifying logos | Excluded after review |
@@ -208,9 +210,9 @@ The `status` column in the CSV is one of:
 - `excluded (owner decision)`: reviewed and left out.
 - `removed (owner decision)`: was in the quiz and has been taken out.
 
-## Possible look-alikes
+## Look-alikes
 
-Compare these at full size before using both logos in a pair:
+The owner decided on 2026-12-30 that look-alike logos stay in the quiz, because telling them apart is the challenge. Known pairs, all kept:
 
 - Bears and Reds: both use a wishbone-shaped C.
 - Cubs 2021 cap and Chicago Fire: both are a C around a star.

@@ -38,7 +38,7 @@ Package versions were checked on the npm registry on 2026-12-29.
 - **Rationale**: The owner decided on 2026-12-29 that logos may be added to the public repository. This also backs them up and makes every copy of the project complete.
 - **What still applies**: The site itself cannot launch until the rights decision is recorded. Each record keeps a fingerprint of its real image, so a placeholder or changed file never counts as ready.
 
-## Official sources
+## Image sources
 
-- **Decision**: Require the web address the image came from, and refuse SportsLogos.net.
+- **Decision**: Require the web address the image came from. Prefer official sources and allow any other. SportsLogos.net was refused until the owner changed this on 2026-12-30.
 - **Rationale**: No list says which sites are official for all 191 teams, so the page shows the address and the owner confirms it.

@@ -31,7 +31,7 @@ Covers FR-001 and FR-007. File names use only the `id`, so they never give away 
 | Field | Rule |
 |---|---|
 | `original` | File name in `catalog/originals/` |
-| `from` | Official web address. Required, and not SportsLogos.net. |
+| `from` | Web address the image came from. Required; any site is allowed. |
 | `fingerprint` | Identifies the finished image, so a changed or missing file is noticed |
 | `small` | True if the original was enlarged |
 
@@ -54,7 +54,9 @@ If `of` no longer matches the record, the confirmation is void. This covers chan
 | `decision` | Empty, `keep both`, `keep one` or `keep neither` |
 | `date`, `reason` | Required once decided |
 
-Keeping one or neither removes the other logos, with the pair's reason.
+Keeping one or neither removes the other logos, with the pair's reason. Their finished images are deleted so players cannot get them, but the originals stay.
+
+A pair is **undecided** while both logos are approved and the decision is not `keep both`. So it opens again if a logo that was not kept is restored and approved.
 
 It starts with these undecided pairs: the Bears C with the Reds' white wishbone C, and the Cubs 2021 cap C with the Chicago Fire C.
 

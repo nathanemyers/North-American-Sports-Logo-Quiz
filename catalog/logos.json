@@ -1,0 +1,2543 @@
+[
+  {
+    "id": "l-38d7",
+    "teamId": "nfl-atlanta-falcons",
+    "letter": "F",
+    "type": "primary",
+    "description": "Bird of prey drawn in the shape of an F",
+    "source": "https://www.sportslogos.net/logos/view/299",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-38d7.svg",
+      "from": "https://static.www.nfl.com/league/api/clubs/logos/ATL.svg",
+      "fingerprint": "b20aeeba4b4369154173d75fedc4d22e42ddf9aa8b00c5a3606f1687c2c52217",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-dc4f",
+    "teamId": "nfl-baltimore-ravens",
+    "letter": "B",
+    "type": "alternate",
+    "description": "Slanted purple and gold B",
+    "source": "https://www.sportslogos.net/logos/view/315",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-dc4f.png",
+      "from": "https://content.sportslogos.net/logos/7/153/full/baltimore_ravens_logo_alternate_19991297.png",
+      "fingerprint": "dccc70e66a76c26ced5f3c240679f623f8857fc5cc3c204464e820c2da9f18bb",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-d69b",
+    "teamId": "nfl-chicago-bears",
+    "letter": "C",
+    "type": "helmet",
+    "description": "Orange wishbone C",
+    "source": "https://www.sportslogos.net/logos/view/16933452002",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-d69b.png",
+      "from": "https://static.clubs.nfl.com/bears/rmhjlqskusugsrddbz4x",
+      "fingerprint": "f52ca82297465855df89f7610512d83d9319edd043cbbf0e688be7ec72e30ba9",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-5efc",
+    "teamId": "nfl-cincinnati-bengals",
+    "letter": "B",
+    "type": "primary",
+    "description": "Orange B with black stripes",
+    "source": "https://www.sportslogos.net/logos/view/15420492021",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-5efc.png",
+      "from": "https://content.sportslogos.net/logos/7/154/full/cincinnati_bengals_logo_primary_2021_sportslogosnet-2049.png",
+      "fingerprint": "9b88337380fc73b6d50cace28efcdf3cbdda9c5d15db6435c186df6c89f84a04",
+      "small": true
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-b458",
+    "teamId": "nfl-green-bay-packers",
+    "letter": "G",
+    "type": "primary",
+    "description": "White G in a green oval",
+    "source": "https://www.sportslogos.net/logos/view/dcy03myfhffbki5d7il3",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-b458.svg",
+      "from": "https://static.www.nfl.com/league/api/clubs/logos/GB.svg",
+      "fingerprint": "4b9e5a3971bad2cc1255d5d87334c2e03541cea6e2be3388821714a57e118d60",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-ff63",
+    "teamId": "nfl-houston-texans",
+    "letter": "H",
+    "type": "alternate",
+    "description": "Ornate H with a star",
+    "source": "https://www.sportslogos.net/logos/view/15777972024",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-ff63.png",
+      "from": "https://content.sportslogos.net/logos/7/157/full/houston_texans_logo_alternate_2024_sportslogosnet-7797.png",
+      "fingerprint": "63b1b6bc5f03fcb658ddf6a6e3c22e8d9fe88d2af704545ebeb2bf43867340ee",
+      "small": true
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-6d61",
+    "teamId": "nfl-indianapolis-colts",
+    "letter": "C",
+    "type": "alternate",
+    "description": "Blue C with a state-shaped cutout",
+    "source": "https://www.sportslogos.net/logos/view/15868532020",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-6d61.jpg",
+      "from": "https://static.clubs.nfl.com/image/private/f_auto/colts/tgafrvmo84od2fmbdnav.jpg",
+      "fingerprint": "aa81a1763b3f37c1e7748c951599cffca504d0eeccf449e047905597564f7f9b",
+      "small": true
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-9358",
+    "teamId": "nfl-minnesota-vikings",
+    "letter": "V",
+    "type": "alternate",
+    "description": "Purple V with horn-like tips",
+    "source": "https://www.sportslogos.net/logos/view/4qsdfvqw9p4aqiy79ebr",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-9358.png",
+      "from": "https://content.sportslogos.net/logos/7/172/full/4qsdfvqw9p4aqiy79ebr.png",
+      "fingerprint": "b0a129d56116918bd3ee151ca1a6479b2fcb0f9578d13f8ad592f3078db74d5b",
+      "small": true
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-78fc",
+    "teamId": "nfl-philadelphia-eagles",
+    "letter": "E",
+    "type": "alternate",
+    "description": "Green angular E",
+    "source": "https://www.sportslogos.net/logos/view/16792692022",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-78fc.png",
+      "from": "https://content.sportslogos.net/logos/7/167/full/philadelphia_eagles_logo_alternate_2022_sportslogosnet-9269.png",
+      "fingerprint": "cd847f379602671f5e347e902baa635fa57fe817bdc0f799a6a033b5c34acd6c",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-e079",
+    "teamId": "nfl-tennessee-titans",
+    "letter": "T",
+    "type": "primary",
+    "description": "White T with stars in a blue circle",
+    "source": "https://www.sportslogos.net/logos/view/16097582026",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-e079.svg",
+      "from": "https://static.www.nfl.com/league/api/clubs/logos/TEN.svg",
+      "fingerprint": "26cd79f102b215bb18136c30677d7706dc00a73cf605cb2e9243e3de63558f6d",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-4267",
+    "teamId": "nfl-washington-commanders",
+    "letter": "W",
+    "type": "primary",
+    "description": "Block W with angled cuts",
+    "source": "https://www.sportslogos.net/logos/view/683260482022",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-4267.svg",
+      "from": "https://static.www.nfl.com/league/api/clubs/logos/WAS.svg",
+      "fingerprint": "14aac6f76cc74308a531f773b7102ea8d25060ef633db2146d3e99db63b2c6da",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-45d5",
+    "teamId": "nba-brooklyn-nets",
+    "letter": "B",
+    "type": "alternate",
+    "description": "B on a basketball outline",
+    "source": "https://www.sportslogos.net/logos/view/378628792025",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-45d5.svg",
+      "from": "https://cdn.nba.com/logos/nba/1610612751/primary/L/logo.svg",
+      "fingerprint": "6fb6f815b9c7c6232aeb404734f2e44d1b0570b3a3056ca29cc82571f0ecf4ee",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-ad15",
+    "teamId": "nba-cleveland-cavaliers",
+    "letter": "C",
+    "type": "alternate",
+    "description": "Slanted wine and gold C",
+    "source": "https://www.sportslogos.net/logos/view/22254472023",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-ad15.svg",
+      "from": "https://cdn.nba.com/logos/nba/1610612739/primary/L/logo.svg",
+      "fingerprint": "00d9c82cec7efaaa287feb288d7c3c9edf14b6a575092d0749a4fa3ee82d8638",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-596e",
+    "teamId": "nba-cleveland-cavaliers",
+    "letter": "V",
+    "type": "alternate",
+    "description": "V drawn as a net under a ball",
+    "source": "https://www.sportslogos.net/logos/view/22226732023",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-596e.png",
+      "from": "https://cdn.nba.com/teams/uploads/sites/1610612739/2025/11/16x9-Gold-1.png",
+      "fingerprint": "5f50a1fde734e4b72d4e4440d84df91e1d1ca264b75498794e09dc2793828c76",
+      "small": true
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-6d40",
+    "teamId": "nba-dallas-mavericks",
+    "letter": "M",
+    "type": "alternate",
+    "description": "Blue M over a basketball and shield",
+    "source": "https://www.sportslogos.net/logos/view/22839302018",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-6d40.png",
+      "from": "https://content.sportslogos.net/logos/6/228/full/3930_dallas_mavericks-alternate-2018.png",
+      "fingerprint": "5756d077a2b910d68fe82a1f03934af8d777a4a7ca3d42e65b5f0b263ca764e3",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-3a76",
+    "teamId": "nba-golden-state-warriors",
+    "letter": "W",
+    "type": "alternate",
+    "description": "Gold W in a blue circle",
+    "source": "https://www.sportslogos.net/logos/view/23521842020",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-3a76.png",
+      "from": "https://content.sportslogos.net/logos/6/235/full/2184_golden_state_warriors-alternate-2020.png",
+      "fingerprint": "a47fcbba49f78bf1dcabbf61177783989064b42c40cdd8bc18ed046190698956",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-bed5",
+    "teamId": "nba-houston-rockets",
+    "letter": "R",
+    "type": "alternate",
+    "description": "Red R with a pointed top and trails below",
+    "source": "https://www.sportslogos.net/logos/view/23033212027",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-bed5.svg",
+      "from": "https://cdn.nba.com/logos/nba/1610612745/primary/L/logo.svg",
+      "fingerprint": "ab43a75510a20ddd589993a9c856c192be9f20d994bbc9099f6785414f8217eb",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-7dae",
+    "teamId": "nba-indiana-pacers",
+    "letter": "P",
+    "type": "alternate",
+    "description": "P with a basketball in motion",
+    "source": "https://www.sportslogos.net/logos/view/22443882026",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-7dae.svg",
+      "from": "https://cdn.nba.com/logos/nba/1610612754/primary/L/logo.svg",
+      "fingerprint": "14c3170c9ac3af3ebfb5497c4dcabaf8d29deaf707aea3112adc3273b7b80a8b",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-5b4a",
+    "teamId": "nba-los-angeles-lakers",
+    "letter": "L",
+    "type": "alternate",
+    "description": "Purple L over a basketball",
+    "source": "https://www.sportslogos.net/logos/view/g4it82hxi9dg55krqieloy4io",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-5b4a.png",
+      "from": "https://content.sportslogos.net/logos/6/237/full/g4it82hxi9dg55krqieloy4io.png",
+      "fingerprint": "e84319f67e728a1cfee3cc4063b7def1a2333999070ea4db8841ff479f2ebfb7",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-4ef7",
+    "teamId": "nba-milwaukee-bucks",
+    "letter": "M",
+    "type": "alternate",
+    "description": "Small M inside a basketball",
+    "source": "https://www.sportslogos.net/logos/view/22599292016",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-4ef7.png",
+      "from": "https://content.sportslogos.net/logos/6/225/full/milwaukee_bucks_logo_alternate_20166226.png",
+      "fingerprint": "e04baf07b97a150233b24e45b6a59382898821acd6a06fd0b4a511a340a67a6b",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-0cec",
+    "teamId": "nba-new-orleans-pelicans",
+    "letter": "N",
+    "type": "alternate",
+    "description": "N in a wheel-like ball",
+    "source": "https://www.sportslogos.net/logos/view/496230882014",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-0cec.png",
+      "from": "https://content.sportslogos.net/logos/6/4962/full/3088_new_orleans_pelicans-alternate-2014.png",
+      "fingerprint": "350f8697e643900abec9c25fbcf8e7ab5ded0dd7d9299fbd6fe4b353dc721181",
+      "small": true
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-97f0",
+    "teamId": "nba-san-antonio-spurs",
+    "letter": "U",
+    "type": "alternate",
+    "description": "Spur that stands in for the U in SPURS",
+    "source": "https://www.sportslogos.net/logos/view/828",
+    "checkedOn": "2026-12-29",
+    "status": "rejected",
+    "decisions": [
+      {
+        "action": "rejected",
+        "date": "2026-12-29",
+        "reason": "Excluded by the project owner in the first review"
+      }
+    ],
+    "image": null,
+    "confirmation": null
+  },
+  {
+    "id": "l-4dd3",
+    "teamId": "nba-utah-jazz",
+    "letter": "J",
+    "type": "alternate",
+    "description": "Music note that stands in for the J in JAZZ",
+    "source": "https://www.sportslogos.net/logos/view/23423312026",
+    "checkedOn": "2026-12-29",
+    "status": "rejected",
+    "decisions": [
+      {
+        "action": "rejected",
+        "date": "2026-12-29",
+        "reason": "Excluded by the project owner in the first review"
+      }
+    ],
+    "image": null,
+    "confirmation": null
+  },
+  {
+    "id": "l-b514",
+    "teamId": "mlb-arizona-diamondbacks",
+    "letter": "A",
+    "type": "primary",
+    "description": "Snakeskin-patterned A",
+    "source": "https://www.sportslogos.net/logos/view/5031252024",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-b514.svg",
+      "from": "https://www.mlbstatic.com/team-logos/109.svg",
+      "fingerprint": "3a76988f5830ce14a34ed58c6883b5c5846374d05e015c4a34be9a83abdb35ea",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-8e96",
+    "teamId": "mlb-arizona-diamondbacks",
+    "letter": "D",
+    "type": "cap",
+    "description": "Snake curled into a D",
+    "source": "https://www.sportslogos.net/logos/view/5019622024",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-8e96.png",
+      "from": "https://content.sportslogos.net/logos/54/50/full/arizona_diamondbacks_logo_cap_2024_sportslogosnet-1962.png",
+      "fingerprint": "6f0c282e0d530c78c5b1a2a6333073cf478446914069017c2010f99ee78d62eb",
+      "small": true
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-937b",
+    "teamId": "mlb-athletics",
+    "letter": "A",
+    "type": "primary",
+    "description": "A followed by a smaller 's",
+    "source": "https://www.sportslogos.net/logos/view/692150012025",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-937b.svg",
+      "from": "https://www.mlbstatic.com/team-logos/133.svg",
+      "fingerprint": "747dc49dde08f5bc71b9f94c77a6e46d74b97f2bd9a6d1c28ac327c7ae0f341c",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-8cf3",
+    "teamId": "mlb-atlanta-braves",
+    "letter": "A",
+    "type": "alternate",
+    "description": "Script capital A",
+    "source": "https://www.sportslogos.net/logos/view/hgn67ue79bffz6zalcadl4ygp",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-8cf3.svg",
+      "from": "https://www.mlbstatic.com/team-logos/144.svg",
+      "fingerprint": "13f5209a24dc935e129c1481a3f04f49a47bffca7686bf7565ce2d84405d5daa",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-0c83",
+    "teamId": "mlb-atlanta-braves",
+    "letter": "A",
+    "type": "batting practice",
+    "description": "Lowercase a",
+    "source": "https://www.sportslogos.net/logos/view/5157522018",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-0c83.png",
+      "from": "https://content.sportslogos.net/logos/54/51/full/5752_atlanta_braves-batting_practice-2018.png",
+      "fingerprint": "6ada9d9477b92d2094185716c9717d811af2f2284778c7400a3c77ae91460cec",
+      "small": true
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-139d",
+    "teamId": "mlb-baltimore-orioles",
+    "letter": "B",
+    "type": "cap",
+    "description": "Orange script B",
+    "source": "https://www.sportslogos.net/logos/view/5234882026",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-139d.png",
+      "from": "https://content.sportslogos.net/logos/53/52/full/baltimore-orioles-cap-2026-5234882026.png",
+      "fingerprint": "8a294cbacd8684dbc755c99b8c627caea7970d490555820135d9209fcff46658",
+      "small": true
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-c279",
+    "teamId": "mlb-baltimore-orioles",
+    "letter": "B",
+    "type": "cap",
+    "description": "Ornate orange B on cream",
+    "source": "https://www.sportslogos.net/logos/view/5291442026",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-c279.png",
+      "from": "https://content.sportslogos.net/logos/53/52/full/baltimore-orioles-cap-2026-5291442026.png",
+      "fingerprint": "40ebef3bbcd00cfd5496146997654aecadf65ced2c78e8da41c392b8a1fcdccd",
+      "small": true
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-974e",
+    "teamId": "mlb-baltimore-orioles",
+    "letter": "O",
+    "type": "alternate",
+    "description": "O followed by a smaller 's",
+    "source": "https://www.sportslogos.net/logos/view/dmzzm800hugf041sqiemoev90",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-974e.png",
+      "from": "https://content.sportslogos.net/logos/53/52/full/dmzzm800hugf041sqiemoev90.gif",
+      "fingerprint": "ce11ada5f0c9d1fca005b6eadd021c52d38ff2b4eb40ea301f6a50c888683756",
+      "small": true
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-efed",
+    "teamId": "mlb-boston-red-sox",
+    "letter": "B",
+    "type": "alternate",
+    "description": "Red serif B",
+    "source": "https://www.sportslogos.net/logos/view/dxd6fu06fzn9mok79qsjnewjv",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-efed.svg",
+      "from": "https://www.mlbstatic.com/team-logos/111.svg",
+      "fingerprint": "f9c47e5cbd4be28b0f126c54a4abef79d1a46f5152dae201a38bcde3eee1fe44",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-7828",
+    "teamId": "mlb-chicago-cubs",
+    "letter": "C",
+    "type": "cap",
+    "description": "Red rounded C",
+    "source": "https://www.sportslogos.net/logos/view/tsw84vqfgzyh5z83dyt5d2bdp",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-7828.png",
+      "from": "https://content.sportslogos.net/logos/54/54/full/chicago_cubs_logo_cap_19588145.png",
+      "fingerprint": "eb8f721bb6032eff3cbce47a6e6cd47c8917f84fefec6e70bd8fa991e486bffd",
+      "small": true
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-d6ad",
+    "teamId": "mlb-chicago-cubs",
+    "letter": "C",
+    "type": "alternate",
+    "description": "Bear walking through a red C",
+    "source": "https://www.sportslogos.net/logos/view/8xxnl877lmzglhb8e78h7f1h5",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-d6ad.png",
+      "from": "https://content.sportslogos.net/logos/54/54/full/8xxnl877lmzglhb8e78h7f1h5.png",
+      "fingerprint": "3e73b9a7dcf84299ac5694d315e22cdde51f68d0af5e5b30858af9cb81294cb3",
+      "small": true
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-adbf",
+    "teamId": "mlb-chicago-cubs",
+    "letter": "C",
+    "type": "cap",
+    "description": "Light C around a red star",
+    "source": "https://www.sportslogos.net/logos/view/5436792021",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-adbf.png",
+      "from": "https://content.sportslogos.net/logos/54/54/full/chicago_cubs_logo_cap_2021_sportslogosnet-3679.png",
+      "fingerprint": "2670a23c72dd4f4d68cb82609ecd2cb1140f12017df70ac9263c637eedf09511",
+      "small": true
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-c419",
+    "teamId": "mlb-cincinnati-reds",
+    "letter": "C",
+    "type": "cap",
+    "description": "White wishbone C",
+    "source": "https://www.sportslogos.net/logos/view/o19o8f66hfuhdjgkohdtjuhhp",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-c419.svg",
+      "from": "https://www.mlbstatic.com/team-logos/team-cap-on-dark/113.svg",
+      "fingerprint": "5fe679fdec580d460e32b42984bbfdb7a6446a6648340c57aca2c19131082a0a",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-f8e2",
+    "teamId": "mlb-cincinnati-reds",
+    "letter": "C",
+    "type": "cap",
+    "description": "Striped angular C",
+    "source": "https://www.sportslogos.net/logos/view/5676932023",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-f8e2.png",
+      "from": "https://content.sportslogos.net/logos/54/56/full/cincinnati_reds_logo_cap_2023_sportslogosnet-7693.png",
+      "fingerprint": "64013d44df48342d0e80019f409cefc892aa3197aa32070b5e70781c75dc4cfc",
+      "small": true
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-a5eb",
+    "teamId": "mlb-cleveland-guardians",
+    "letter": "C",
+    "type": "alternate",
+    "description": "Angular red C",
+    "source": "https://www.sportslogos.net/logos/view/680465892022",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-a5eb.svg",
+      "from": "https://www.mlbstatic.com/team-logos/114.svg",
+      "fingerprint": "1662fb9d9f81f6fa6a60faec290cd0d65ccd62992c19669b0a421b935be3b253",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-089b",
+    "teamId": "mlb-cleveland-guardians",
+    "letter": "G",
+    "type": "primary",
+    "description": "Winged G around a baseball",
+    "source": "https://www.sportslogos.net/logos/view/680455382022",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-089b.svg",
+      "from": "https://www.mlbstatic.com/team-logos/team-primary-on-light/114.svg",
+      "fingerprint": "833e9de18ab59b7f137aafd3b0c21b1cc38a875b8447815727ec3ebd47bc37cf",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-a80d",
+    "teamId": "mlb-detroit-tigers",
+    "letter": "D",
+    "type": "primary",
+    "description": "Old English D",
+    "source": "https://www.sportslogos.net/logos/view/5989642016",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-a80d.svg",
+      "from": "https://www.mlbstatic.com/team-logos/116.svg",
+      "fingerprint": "21578da7b291cec82185f9a941a8c7c726367d7131eb6954b0504a32163c556d",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-abbb",
+    "teamId": "mlb-houston-astros",
+    "letter": "H",
+    "type": "alternate",
+    "description": "White H on an orange star",
+    "source": "https://www.sportslogos.net/logos/view/492967532013",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-abbb.svg",
+      "from": "https://www.mlbstatic.com/team-logos/team-cap-on-light/117.svg",
+      "fingerprint": "c1b9880b22f8d96a04190b93b4e3f88490b1bd511276d539e7bf7cfb17b3b2fd",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-ca3e",
+    "teamId": "mlb-houston-astros",
+    "letter": "A",
+    "type": "cap",
+    "description": "Navy A with a shooting star",
+    "source": "https://www.sportslogos.net/logos/view/492939022025",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-ca3e.png",
+      "from": "https://content.sportslogos.net/logos/53/4929/full/houston-astros-cap-2025-492939022025.png",
+      "fingerprint": "53f92bfe2817f32841f9ffe248926752a10538cabab2dcb61df92a71375d7b9c",
+      "small": true
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-8559",
+    "teamId": "mlb-los-angeles-angels",
+    "letter": "A",
+    "type": "primary",
+    "description": "Red A with a ring around its tip",
+    "source": "https://www.sportslogos.net/logos/view/652143892016",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-8559.svg",
+      "from": "https://www.mlbstatic.com/team-logos/108.svg",
+      "fingerprint": "d4394f72f679a2fb0263a5032b27302bc1de0d816a78dc91a18e6caaac053737",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-fabd",
+    "teamId": "mlb-miami-marlins",
+    "letter": "M",
+    "type": "alternate",
+    "description": "M with a leaping billfish",
+    "source": "https://www.sportslogos.net/logos/view/363742192019",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-fabd.svg",
+      "from": "https://www.mlbstatic.com/team-logos/146.svg",
+      "fingerprint": "419c77e777b57d095bf35ac837b721e18878463c0d4f6eea817c7d7775f51e96",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-e6a5",
+    "teamId": "mlb-miami-marlins",
+    "letter": "F",
+    "type": "cap",
+    "description": "F with a billfish wrapped around it",
+    "source": "https://www.sportslogos.net/logos/view/363717712026",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-e6a5.png",
+      "from": "https://content.sportslogos.net/logos/54/3637/full/miami-marlins-cap-2026-363717712026.png",
+      "fingerprint": "7d483ddfe844f66eb174a91d7d5114984b878ad4d940600b0d2c637ba116643e",
+      "small": true
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-54cf",
+    "teamId": "mlb-milwaukee-brewers",
+    "letter": "M",
+    "type": "alternate",
+    "description": "M on a map of a US state",
+    "source": "https://www.sportslogos.net/logos/view/6481722020",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-54cf.png",
+      "from": "https://content.sportslogos.net/logos/54/64/full/8172_milwaukee_brewers-alternate-2020.png",
+      "fingerprint": "04f5363171f54fc815c3fa394c17ff7816efcffcebc24019186bc125dca4c7bb",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-dcb7",
+    "teamId": "mlb-minnesota-twins",
+    "letter": "M",
+    "type": "alternate",
+    "description": "M under a red star",
+    "source": "https://www.sportslogos.net/logos/view/6595172023",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-dcb7.png",
+      "from": "https://content.sportslogos.net/logos/53/65/full/minnesota_twins_logo_alternate_2023_sportslogosnet-9517.png",
+      "fingerprint": "6d37b27086aee3fb79a7828fee2e02547ddfb9cb31708b4a777aacc1e87dbd99",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-ea7f",
+    "teamId": "mlb-philadelphia-phillies",
+    "letter": "P",
+    "type": "cap",
+    "description": "Rounded white P",
+    "source": "https://www.sportslogos.net/logos/view/ya6m9cyfm1h9uildz4yseecps",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-ea7f.svg",
+      "from": "https://www.mlbstatic.com/team-logos/team-cap-on-dark/143.svg",
+      "fingerprint": "3f29d3ded3bfcc9e170ede6314a1dc0f555ad839e084ef182d6dcabc0a6faafa",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-8c53",
+    "teamId": "mlb-philadelphia-phillies",
+    "letter": "P",
+    "type": "cap",
+    "description": "Retro P with a baseball swirl",
+    "source": "https://www.sportslogos.net/logos/view/7029742019",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-8c53.png",
+      "from": "https://content.sportslogos.net/logos/54/70/full/2974_philadelphia_phillies-cap-2019.png",
+      "fingerprint": "ff7a105e59768aabba1ca8b46a6bf5fcf4c51385e6f73ecd1fa504b544b21870",
+      "small": true
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-63a5",
+    "teamId": "mlb-pittsburgh-pirates",
+    "letter": "P",
+    "type": "primary",
+    "description": "Gold angular P",
+    "source": "https://www.sportslogos.net/logos/view/7112502014",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-63a5.svg",
+      "from": "https://www.mlbstatic.com/team-logos/134.svg",
+      "fingerprint": "e644dfaa4e2e60838a09ae356292b3573ccbe572668886c2d74e6bc7f7c736f9",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-9352",
+    "teamId": "mlb-seattle-mariners",
+    "letter": "S",
+    "type": "cap",
+    "description": "S over a compass rose",
+    "source": "https://www.sportslogos.net/logos/view/teha9thtkf0t63ihghypefrdj",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-9352.svg",
+      "from": "https://www.mlbstatic.com/team-logos/136.svg",
+      "fingerprint": "d60261834451f2208f9213dbd00bb98d27c754f3e675641ed4dc5ea19e86969f",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-c87f",
+    "teamId": "mlb-seattle-mariners",
+    "letter": "S",
+    "type": "cap",
+    "description": "Plain cream block S",
+    "source": "https://www.sportslogos.net/logos/view/7517912026",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-c87f.png",
+      "from": "https://content.sportslogos.net/logos/53/75/full/seattle-mariners-cap-2026-7517912026.png",
+      "fingerprint": "b5d84a7657b187246f1fa3537de2aac4b083530b3eedf4afe6e0cbfd25d7371b",
+      "small": true
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-4697",
+    "teamId": "mlb-seattle-mariners",
+    "letter": "M",
+    "type": "cap",
+    "description": "Trident drawn as an M",
+    "source": "https://www.sportslogos.net/logos/view/7567762023",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-4697.png",
+      "from": "https://content.sportslogos.net/logos/53/75/full/seattle_mariners_logo_cap_2023_sportslogosnet-6776.png",
+      "fingerprint": "19afc82f4ad8031947f729e7ac6180322bf3ad4ba9900a9e2507e30b53766925",
+      "small": true
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-f39c",
+    "teamId": "mlb-texas-rangers",
+    "letter": "T",
+    "type": "primary",
+    "description": "Red serif T with a blue shadow",
+    "source": "https://www.sportslogos.net/logos/view/7755052024",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-f39c.svg",
+      "from": "https://www.mlbstatic.com/team-logos/140.svg",
+      "fingerprint": "3790f0cb4b8c96cd17972037abae0d1e64d49510cd3eadbb9e849984c43c3bc8",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-8117",
+    "teamId": "mlb-texas-rangers",
+    "letter": "T",
+    "type": "cap",
+    "description": "Cream block T on maroon",
+    "source": "https://www.sportslogos.net/logos/view/7792642026",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-8117.png",
+      "from": "https://content.sportslogos.net/logos/53/77/full/texas-rangers-cap-2026-7792642026.png",
+      "fingerprint": "411130ee6a86f389f4df28058832772ea09850a1f6a44eca167c8178390821a3",
+      "small": true
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-be53",
+    "teamId": "mlb-toronto-blue-jays",
+    "letter": "T",
+    "type": "cap",
+    "description": "T mostly covered by a maple leaf",
+    "source": "https://www.sportslogos.net/logos/view/7828432024",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-be53.png",
+      "from": "https://content.sportslogos.net/logos/53/78/full/toronto_blue_jays_logo_cap_2024_sportslogosnet-2843.png",
+      "fingerprint": "f0ab2b24504b34eed35016daecf1ef0ddfdf390f3c41d887a7675df852f7e5fd",
+      "small": true
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-862e",
+    "teamId": "mlb-washington-nationals",
+    "letter": "W",
+    "type": "cap",
+    "description": "Curly script W",
+    "source": "https://www.sportslogos.net/logos/view/k05xqttskhbs1ywf6g6al6ter",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-862e.svg",
+      "from": "https://www.mlbstatic.com/team-logos/120.svg",
+      "fingerprint": "0bc4f13ce70e2fc7410ad039f1c06fa523a134276872cddec3486d88adad1fea",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-80d6",
+    "teamId": "mlb-washington-nationals",
+    "letter": "W",
+    "type": "cap",
+    "description": "W with a domed building cutout and blossoms",
+    "source": "https://www.sportslogos.net/logos/view/57878882025",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-80d6.png",
+      "from": "https://content.sportslogos.net/logos/54/578/full/washington-nationals-cap-2025-57878882025.png",
+      "fingerprint": "5505182953a787258f78f7c869de3c70d65a4c2c54972358a2ee37b16fb369bc",
+      "small": true
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-d146",
+    "teamId": "nhl-anaheim-ducks",
+    "letter": "D",
+    "type": "alternate",
+    "description": "Webbed foot shaped as a D",
+    "source": "https://www.sportslogos.net/logos/view/173639342025",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-d146.png",
+      "from": "https://content.sportslogos.net/logos/1/1736/full/anaheim_ducks_logo_alternate_2025_sportslogosnet-3934.png",
+      "fingerprint": "27f5db3bb618808c6ea6ca4f39da2eb61fc3f9b8da3190c62716a439d4c4f342",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-324c",
+    "teamId": "nhl-boston-bruins",
+    "letter": "B",
+    "type": "primary",
+    "description": "B in a spoked wheel",
+    "source": "https://www.sportslogos.net/logos/view/367442026",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-324c.svg",
+      "from": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
+      "fingerprint": "3ae25d5d940f42ddb8762ad616f7352895facc3ec515471116ed70bb212c28f9",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-902e",
+    "teamId": "nhl-calgary-flames",
+    "letter": "C",
+    "type": "primary",
+    "description": "C with fire trailing behind it",
+    "source": "https://www.sportslogos.net/logos/view/548202021",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-902e.svg",
+      "from": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
+      "fingerprint": "aab69e71dda1c90add8201d9f86285e49235d0dbdb66d57ba15c92302f2c50da",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-83a6",
+    "teamId": "nhl-chicago-blackhawks",
+    "letter": "C",
+    "type": "alternate",
+    "description": "C with crossed tomahawks",
+    "source": "https://www.sportslogos.net/logos/view/785342000",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-83a6.png",
+      "from": "https://content.sportslogos.net/logos/1/7/full/8534_chicago_blackhawks-alternate-2000.png",
+      "fingerprint": "1b2626473f8a6989fde52e938a61f0d278592d2525f94fcf05f171b8489268b4",
+      "small": true
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-0229",
+    "teamId": "nhl-colorado-avalanche",
+    "letter": "A",
+    "type": "primary",
+    "description": "A with swirling snow",
+    "source": "https://www.sportslogos.net/logos/view/64",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-0229.svg",
+      "from": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
+      "fingerprint": "629991786aa191eaa36780606dadb5ec054cdfcd379a20053cd56abaf5e4213b",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-4a8d",
+    "teamId": "nhl-colorado-avalanche",
+    "letter": "C",
+    "type": "secondary",
+    "description": "Burgundy C around a black puck",
+    "source": "https://www.sportslogos.net/logos/view/824802018",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-4a8d.png",
+      "from": "https://content.sportslogos.net/logos/1/8/full/2480_colorado_avalanche-secondary-2018.png",
+      "fingerprint": "244bdeeebc535c5e3d85b6a986593caa5dfe25a973fef2cb9be5d737345c1126",
+      "small": true
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-5bfe",
+    "teamId": "nhl-dallas-stars",
+    "letter": "D",
+    "type": "primary",
+    "description": "D on a green five-pointed shape",
+    "source": "https://www.sportslogos.net/logos/view/1043322022",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-5bfe.svg",
+      "from": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
+      "fingerprint": "bf0a6a9409d0d1eb728fb7c9be24ab01f49d045300afd383c485fa6404bfab8f",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-6984",
+    "teamId": "nhl-minnesota-wild",
+    "letter": "M",
+    "type": "alternate",
+    "description": "Green thorn-like M",
+    "source": "https://www.sportslogos.net/logos/view/1597832018",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-6984.png",
+      "from": "https://content.sportslogos.net/logos/1/15/full/9783_minnesota_wild-alternate-2018.png",
+      "fingerprint": "5ebcae14a068bec30aaf3cc57840515707a66d279dff7866321843c473887162",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-9a6a",
+    "teamId": "nhl-montreal-canadiens",
+    "letter": "C",
+    "type": "primary",
+    "description": "Red C around a smaller H",
+    "source": "https://www.sportslogos.net/logos/view/124",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-9a6a.svg",
+      "from": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
+      "fingerprint": "08ac686b2788dde7cb165f041b8c58d1cf91ac1e3a4e2ff262ba85e3ae9f5d4b",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-c9ca",
+    "teamId": "nhl-ottawa-senators",
+    "letter": "S",
+    "type": "alternate",
+    "description": "S in a winged laurel",
+    "source": "https://www.sportslogos.net/logos/view/2114162021",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-c9ca.png",
+      "from": "https://content.sportslogos.net/logos/1/21/full/1416_ottawa_senators-alternate-2021.png",
+      "fingerprint": "86ed67b73216322aa7d8b26b6f85304befacc4b103226fb25643c463d6a6b7c1",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-366e",
+    "teamId": "nhl-philadelphia-flyers",
+    "letter": "P",
+    "type": "primary",
+    "description": "Winged P with an orange dot",
+    "source": "https://www.sportslogos.net/logos/view/2231452024",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-366e.svg",
+      "from": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
+      "fingerprint": "17d7c6866b05b49e52ccda8a0bdc599330110f3a08f53086b31c15e309773e14",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-5ccd",
+    "teamId": "nhl-seattle-kraken",
+    "letter": "S",
+    "type": "primary",
+    "description": "Tentacled S with a red eye",
+    "source": "https://www.sportslogos.net/logos/view/674079522022",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-5ccd.svg",
+      "from": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
+      "fingerprint": "9d98630c83842c91000fe8f0af10fcab227e5d53c4a0607b956bd90b967ed06d",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-8227",
+    "teamId": "nhl-utah-mammoth",
+    "letter": "U",
+    "type": "alternate",
+    "description": "U with a curved white tusk",
+    "source": "https://www.sportslogos.net/logos/view/694466102026",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-8227.png",
+      "from": "https://media.d3.nhle.com/image/private/t_q-best/f_png/prd/ahalawgyygdcoaall0ix",
+      "fingerprint": "dc2216d1ac36dce8a6486187697e254c6930c63aee78ce60e102a4df8c815ca9",
+      "small": true
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-e9d7",
+    "teamId": "nhl-vancouver-canucks",
+    "letter": "V",
+    "type": "alternate",
+    "description": "V with a lumberjack",
+    "source": "https://www.sportslogos.net/logos/view/mo4s55icd2yfae5f644c",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-e9d7.png",
+      "from": "https://content.sportslogos.net/logos/1/29/full/mo4s55icd2yfae5f644c.png",
+      "fingerprint": "39f214c20d9d1589767b44521e11b59ed6684a4e8d5ff036c1df5c71a0074c79",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-144c",
+    "teamId": "nhl-vancouver-canucks",
+    "letter": "C",
+    "type": "primary",
+    "description": "Orca shaped as a C",
+    "source": "https://www.sportslogos.net/logos/view/2920842020",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-144c.svg",
+      "from": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
+      "fingerprint": "4f39944b2efed1459d8998745c40dcd5aadb3172c68be2efe43d7630415eef49",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-5120",
+    "teamId": "nhl-vancouver-canucks",
+    "letter": "C",
+    "type": "alternate",
+    "description": "Rink and stick shaped as a C",
+    "source": "https://www.sportslogos.net/logos/view/2988772020",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-5120.svg",
+      "from": "https://assets.nhle.com/logos/nhl/svg/VAN_19701971-19771978_light.svg",
+      "fingerprint": "ce1d9d3a220fd8d9ddeef8fffb217e9dd67fcf248d14a7ef2324ea629e598269",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-5b29",
+    "teamId": "nhl-vegas-golden-knights",
+    "letter": "V",
+    "type": "primary",
+    "description": "V formed by a helmet's opening",
+    "source": "https://www.sportslogos.net/logos/view/611426842018",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-5b29.svg",
+      "from": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
+      "fingerprint": "78a7f3116f4ecec48fa769726f9be34bb83d5e47e2057f53e474c5811eefb339",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-be98",
+    "teamId": "nhl-washington-capitals",
+    "letter": "W",
+    "type": "alternate",
+    "description": "Eagle shaped as a W",
+    "source": "https://www.sportslogos.net/logos/view/b9hvwjslf7jzh18ej6y4",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-be98.svg",
+      "from": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
+      "fingerprint": "6010b538ff34c54c1757f3cd9bd19017840b95a1e4310bc2e0149f30c94dfc7d",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-dd6e",
+    "teamId": "mls-atlanta-united-fc",
+    "letter": "A",
+    "type": "alternate",
+    "description": "A with a railroad spike",
+    "source": "https://www.sportslogos.net/logos/view/547531762017",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-dd6e.png",
+      "from": "https://content.sportslogos.net/logos/9/5475/full/atlanta-united-fc-alternate-logo-2017-547531762017.png",
+      "fingerprint": "1fd6c63906053bf7521136ebe1c9e91c1f35b40e7f2ddd6e09ce39a9a5c9dc8d",
+      "small": true
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-fcf3",
+    "teamId": "mls-chicago-fire",
+    "letter": "C",
+    "type": "primary",
+    "description": "Red C around a star",
+    "source": "https://www.sportslogos.net/logos/view/32390352022",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-fcf3.svg",
+      "from": "https://images.mlssoccer.com/image/upload/v1633105014/assets/chi/logos/CHI_Logo-2021.svg",
+      "fingerprint": "a3c866ee7af34e7aafb0c2e0779988054093ee45298405a45788e9160fc6d622",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-c396",
+    "teamId": "mls-new-england-revolution",
+    "letter": "R",
+    "type": "alternate",
+    "description": "R with a red slash",
+    "source": "https://www.sportslogos.net/logos/view/32777522022",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-c396.png",
+      "from": "https://images.mlssoccer.com/image/upload/v1695757301/assets/ner/logos/NE_Logo_seal_480x480.png",
+      "fingerprint": "cc2c0205ed7f9c7657b72e72465e72785b9d2602b61705b216488224599931f4",
+      "small": true
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-28d2",
+    "teamId": "mls-portland-timbers",
+    "letter": "P",
+    "type": "alternate",
+    "description": "Green P with an axe cutout",
+    "source": "https://www.sportslogos.net/logos/view/283657762011",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-28d2.png",
+      "from": "https://content.sportslogos.net/logos/9/2836/full/5776_portland__timbers-alternate-2011.png",
+      "fingerprint": "111b51312a643bfb95b44b6c8b1fe6435a2053d80c32379a6f31df83b1b741aa",
+      "small": true
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-7ed3",
+    "teamId": "mls-portland-timbers",
+    "letter": "T",
+    "type": "alternate",
+    "description": "Axe that looks like a T",
+    "source": "https://www.sportslogos.net/logos/view/283624122011",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-7ed3.png",
+      "from": "https://content.sportslogos.net/logos/9/2836/full/2412_portland__timbers-partial-2011.png",
+      "fingerprint": "02c8731b5c264a211335820561bdacd747bfc43eb2a0f44532ac0ce2b2758c39",
+      "small": true
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-b520",
+    "teamId": "mls-toronto-fc",
+    "letter": "T",
+    "type": "alternate",
+    "description": "T with a small F and C",
+    "source": "https://www.sportslogos.net/logos/view/ui5bfgclam6h4cjsg4nqq9e7a",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-b520.png",
+      "from": "https://content.sportslogos.net/logos/9/1249/full/ui5bfgclam6h4cjsg4nqq9e7a.gif",
+      "fingerprint": "5fc34a364c8168f32d14439688028dd808d201c38a352353d603da38d2af1545",
+      "small": true
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-30d9",
+    "teamId": "wnba-atlanta-dream",
+    "letter": "A",
+    "type": "alternate",
+    "description": "White A with a star in a shield",
+    "source": "https://www.sportslogos.net/logos/view/261495002020",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-30d9.svg",
+      "from": "https://cdn.wnba.com/logos/wnba/1611661330/primary/L/logo.svg",
+      "fingerprint": "4403e90224dbc2cf7f1dd25ecb9025ffc84345b606bd19712cf3ae37a2b2d975",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-ddf0",
+    "teamId": "wnba-cleveland-sirens",
+    "letter": "S",
+    "type": "alternate",
+    "description": "Single letter S",
+    "source": "https://www.sportslogos.net/logos/view/698257342028",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-ddf0.png",
+      "from": "https://content.sportslogos.net/logos/16/6982/full/cleveland-sirens-alternate-logo-2028-698257342028.png",
+      "fingerprint": "efde4f4a449e3b62d62e86c9dfff4b14608e7fd66b7a9e9ab4e33d587f9bc10a",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-90d8",
+    "teamId": "wnba-houston-comets",
+    "letter": "H",
+    "type": "alternate",
+    "description": "H crossed by a streaking ball of light",
+    "source": "https://www.sportslogos.net/logos/view/700745212027",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-90d8.png",
+      "from": "https://cdn.wnba.com/sites/1611661316/2026/10/houCOMETS-primary-icon-full-color.png",
+      "fingerprint": "43a52aa85923f931fe1f8d290afadece957a19e022dc0370b47e892ea2a2b8cb",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-3f9a",
+    "teamId": "wnba-indiana-fever",
+    "letter": "F",
+    "type": "alternate",
+    "description": "Script F with a basketball",
+    "source": "https://www.sportslogos.net/logos/view/v6t3jvrvccgw0dkgfod2q3kyr",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-3f9a.png",
+      "from": "https://content.sportslogos.net/logos/16/315/full/v6t3jvrvccgw0dkgfod2q3kyr.png",
+      "fingerprint": "88543a7f1c683073bb961c328e0cb0d3e7cfd6e84c6e30818c9fd878a4ab0603",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-1eea",
+    "teamId": "wnba-phoenix-mercury",
+    "letter": "M",
+    "type": "alternate",
+    "description": "Lowercase m on an orange and purple ball",
+    "source": "https://www.sportslogos.net/logos/view/31048542026",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-1eea.svg",
+      "from": "https://cdn.wnba.com/logos/wnba/1611661317/primary/L/logo.svg",
+      "fingerprint": "4d836c3440ca077a775f775797ff28a2ef10dd5d808cd352a7724a383fc891ef",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-f7f5",
+    "teamId": "wnba-portland-fire",
+    "letter": "P",
+    "type": "alternate",
+    "description": "Red blackletter P on a basketball",
+    "source": "https://www.sportslogos.net/logos/view/694661082026",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-f7f5.png",
+      "from": "https://content.sportslogos.net/logos/16/6946/full/portland-fire-alternate-logo-2026-694661082026.png",
+      "fingerprint": "6e250c9fac36a9a076ebfa5a737373b34f99105676444736f0b24bc5e047c937",
+      "small": true
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-49e6",
+    "teamId": "wnba-toronto-tempo",
+    "letter": "T",
+    "type": "alternate",
+    "description": "T with speed lines",
+    "source": "https://www.sportslogos.net/logos/view/692233952026",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-49e6.svg",
+      "from": "https://cdn.wnba.com/logos/wnba/1611661332/primary/L/logo.svg",
+      "fingerprint": "57103799c20695de28e1fa7fb7aefc22cc7c33b483e7d50b19266ad200a2f139",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-ff44",
+    "teamId": "wnba-las-vegas-aces",
+    "letter": "A",
+    "type": "alternate",
+    "description": "Diamond with an abstract A",
+    "source": "https://www.sportslogos.net/logos/view/657584412024",
+    "checkedOn": "2026-12-29",
+    "status": "rejected",
+    "decisions": [
+      {
+        "action": "rejected",
+        "date": "2026-12-29",
+        "reason": "Excluded by the project owner in the first review"
+      }
+    ],
+    "image": null,
+    "confirmation": null
+  },
+  {
+    "id": "l-1c44",
+    "teamId": "cfl-montreal-alouettes",
+    "letter": "M",
+    "type": "primary",
+    "description": "M shaped as a bird",
+    "source": "https://www.sportslogos.net/logos/view/9589342024",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-1c44.svg",
+      "from": "https://content.cfl.ca/logos/mtl-primary.svg",
+      "fingerprint": "5db61cb221c0a31197534bb56d40f217f9af47179dd24279c9ea8781ac438ec7",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-1ff9",
+    "teamId": "cfl-ottawa-redblacks",
+    "letter": "R",
+    "type": "primary",
+    "description": "R on a saw blade",
+    "source": "https://www.sportslogos.net/logos/view/503398272014",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-1ff9.svg",
+      "from": "https://content.cfl.ca/logos/ott-primary.svg",
+      "fingerprint": "0870f64d5675f77aec9a2dd52c2bad037ba08d406487822fc8e11c3cf1702321",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-05d8",
+    "teamId": "cfl-saskatchewan-roughriders",
+    "letter": "S",
+    "type": "primary",
+    "description": "S with wheat sheaves",
+    "source": "https://www.sportslogos.net/logos/view/9862612016",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-05d8.svg",
+      "from": "https://content.cfl.ca/logos/ssk-primary.svg",
+      "fingerprint": "b46dbd65aced69d88c71e8b28a2e75526b5e93957677caaeceaf50dcd3c7f540",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-fb5f",
+    "teamId": "cfl-toronto-argonauts",
+    "letter": "A",
+    "type": "primary",
+    "description": "Small A on a ship's sail",
+    "source": "https://www.sportslogos.net/logos/view/9948162021",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-fb5f.svg",
+      "from": "https://content.cfl.ca/logos/tor-primary.svg",
+      "fingerprint": "24a7b2cb77ac230400128de99b59abaca4d4bc8f778651ef160d0949b0a85dcb",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-e4c8",
+    "teamId": "cfl-winnipeg-blue-bombers",
+    "letter": "W",
+    "type": "primary",
+    "description": "Block W",
+    "source": "https://www.sportslogos.net/logos/view/10025172012",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-e4c8.svg",
+      "from": "https://content.cfl.ca/logos/wpg-primary.svg",
+      "fingerprint": "e47a31a4c54cd4f118d00d8907b18333870d6d42cff46e4ddcc8d2c4af8709f5",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-c7af",
+    "teamId": "pwhl-boston-fleet",
+    "letter": "B",
+    "type": "primary",
+    "description": "B with a wave pattern",
+    "source": "https://www.sportslogos.net/logos/view/691013092025",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-c7af.svg",
+      "from": "https://res.cloudinary.com/pwhl-low/image/upload/v1727726467/PWHL-BostonFleet-Primary-Logo-cropped_wcz9xj.svg",
+      "fingerprint": "f1da0544330d912b881cc1ae6fa6c195d5608155ca17c446c2af729c43493b62",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-51e2",
+    "teamId": "pwhl-minnesota-frost",
+    "letter": "F",
+    "type": "primary",
+    "description": "Icicle-shaped F",
+    "source": "https://www.sportslogos.net/logos/view/691253142025",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-51e2.svg",
+      "from": "https://res.cloudinary.com/pwhl-low/image/upload/v1727723963/PWHL_Minnesota_Frost_Emblem_Primary_cmwh4l.svg",
+      "fingerprint": "9e680a57805e5fecf28a6e3d11339b32c2add9006cc8ddd22b498535e5459f0d",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-d2df",
+    "teamId": "pwhl-ottawa-charge",
+    "letter": "C",
+    "type": "primary",
+    "description": "C with speed lines",
+    "source": "https://www.sportslogos.net/logos/view/691533722025",
+    "checkedOn": "2026-12-29",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-29"
+      }
+    ],
+    "image": {
+      "original": "l-d2df.svg",
+      "from": "https://res.cloudinary.com/pwhl-low/image/upload/v1727724322/PWHL_Ottawa_Charge_Emblem_Primary_bnbixd.svg",
+      "fingerprint": "1f7c4159a6beea19197bf62d6b4155083f7b9d587398b7558b558fbcf191d446",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-92cb",
+    "teamId": "nfl-chicago-bears",
+    "letter": "B",
+    "type": "alternate",
+    "description": "Orange script B, on the 2026 sideline hat",
+    "source": "https://www.wrigleyvillesports.com/products/chicago-bears-new-era-9seventy-stretch-snap-script-b-adjustable-cap",
+    "checkedOn": "2026-12-30",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-30"
+      }
+    ],
+    "image": {
+      "original": "l-92cb.png",
+      "from": "https://i.pinimg.com/originals/f0/06/ef/f006ef4bb7a4eb2d324dc6c55c715a32.jpg",
+      "fingerprint": "4bb7591a315951e8af89d4be084fb19be4435be9fc5355704367ce5ee3a9da18",
+      "small": true
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-ccb8",
+    "teamId": "nfl-dallas-cowboys",
+    "letter": "D",
+    "type": "alternate",
+    "description": "Block D with angled corners, seen on licensed hats",
+    "source": "https://shop.profootballhof.com/products/cowboys-mens-47-clean-up-d-hat",
+    "checkedOn": "2026-12-30",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-30"
+      }
+    ],
+    "image": {
+      "original": "l-ccb8.png",
+      "from": "https://i.pinimg.com/736x/c2/d3/45/c2d3453ad9fce5b2a2327bfca934ec59.jpg",
+      "fingerprint": "2d6571b0ad0f3447a51f6877c5ac4eee4135285721da50c45367d4e0c7feb848",
+      "small": true
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-e628",
+    "teamId": "nfl-denver-broncos",
+    "letter": "D",
+    "type": "helmet",
+    "description": "Orange D with a white horse, on the throwback helmet",
+    "source": "https://www.sportslogos.net/logos/view/jo4exfg01jgmyq3y4g9hfep00",
+    "checkedOn": "2026-12-30",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-30"
+      }
+    ],
+    "image": {
+      "original": "l-e628.png",
+      "from": "https://content.sportslogos.net/logos/7/161/full/jo4exfg01jgmyq3y4g9hfep00.gif",
+      "fingerprint": "445cfab1f786d67aaf6a64b24404789f707d7302fe69f27ad56ac3a78369d72f",
+      "small": true
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-1741",
+    "teamId": "nfl-philadelphia-eagles",
+    "letter": "E",
+    "type": "alternate",
+    "description": "White E with wing-like points on the left",
+    "source": "https://www.sportslogos.net/logos/view/4640",
+    "checkedOn": "2026-12-30",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-30"
+      }
+    ],
+    "image": {
+      "original": "l-1741.png",
+      "from": "https://content.sportslogos.net/logos/7/167/full/4640.png",
+      "fingerprint": "a317f62b8e0b8e819376318ea382cdf181350a18684267489a737bf68011ca4a",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-7dcc",
+    "teamId": "nba-phoenix-suns",
+    "letter": "S",
+    "type": "alternate",
+    "description": "S formed by the gaps in a black and orange burst",
+    "source": "https://www.sportslogos.net/logos/view/23821622014",
+    "checkedOn": "2026-12-30",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-30"
+      }
+    ],
+    "image": {
+      "original": "l-7dcc.png",
+      "from": "https://content.sportslogos.net/logos/6/238/full/phoenix_suns_logo_alternate_20147444.png",
+      "fingerprint": "5d61dad6c0f66c26f878b2a8753a438e050b8bf6aa9a206e2b51cd66c48d224e",
+      "small": true
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-f741",
+    "teamId": "wnba-toronto-tempo",
+    "letter": "T",
+    "type": "alternate",
+    "description": "Small T on a basketball with speed lines",
+    "source": "https://www.sportslogos.net/logos/view/692290542026",
+    "checkedOn": "2026-12-30",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-30"
+      }
+    ],
+    "image": {
+      "original": "l-f741.png",
+      "from": "https://content.sportslogos.net/logos/16/6922/full/toronto_tempo_logo_alternate_2026_sportslogosnet-9054.png",
+      "fingerprint": "e334913beefab045a80da9d9ef1ae1698129c4a17f39f9ac33f92932a08e3724",
+      "small": false
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-3571",
+    "teamId": "mlb-los-angeles-dodgers",
+    "letter": "D",
+    "type": "cap",
+    "description": "White script D",
+    "source": "https://www.sportslogos.net/logos/view/6314912024",
+    "checkedOn": "2026-12-30",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-30"
+      }
+    ],
+    "image": {
+      "original": "l-3571.png",
+      "from": "https://content.sportslogos.net/logos/54/63/full/los-angeles-dodgers-cap-2016-6396172016.png",
+      "fingerprint": "1e883b28944380d0dd8c15349fe8f3f0d82d99f28d3913344bf41eb1eee237c2",
+      "small": true
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-d316",
+    "teamId": "mlb-arizona-diamondbacks",
+    "letter": "S",
+    "type": "cap",
+    "description": "Teal snake curled into an S",
+    "source": "https://www.sportslogos.net/logos/view/5070152025",
+    "checkedOn": "2026-12-30",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-30"
+      }
+    ],
+    "image": {
+      "original": "l-d316.png",
+      "from": "https://content.sportslogos.net/logos/54/50/full/arizona-diamondbacks-cap-2025-5070152025.png",
+      "fingerprint": "125b31e2904d155023deef4b27cc071db530d78d481830bdb966d9e8c35777be",
+      "small": true
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-f5fb",
+    "teamId": "mlb-detroit-tigers",
+    "letter": "D",
+    "type": "alternate",
+    "description": "Heavier Old English D with a straight right side",
+    "source": "https://www.sportslogos.net/logos/view/mpkxgk9o8cfhk43x65m70exh1",
+    "checkedOn": "2026-12-30",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-30"
+      }
+    ],
+    "image": {
+      "original": "l-f5fb.png",
+      "from": "https://content.sportslogos.net/logos/53/59/full/mpkxgk9o8cfhk43x65m70exh1.gif",
+      "fingerprint": "80507fa6c84d9942eb7c995b87e9329f235a39029e90366ce9c92afb8033777b",
+      "small": true
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-273f",
+    "teamId": "mlb-kansas-city-royals",
+    "letter": "R",
+    "type": "alternate",
+    "description": "R drawn in thin purple and blue lines under a crown",
+    "source": "https://www.sportslogos.net/logos/view/6240742026",
+    "checkedOn": "2026-12-30",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-30"
+      }
+    ],
+    "image": {
+      "original": "l-273f.png",
+      "from": "https://content.sportslogos.net/logos/53/62/full/kansas-city-royals-jersey-2026-6240742026.png",
+      "fingerprint": "91d30260f01d0a4b2ae2c2146d78f00bd2e782a53b557ac0cead3d73d23ce629",
+      "small": true
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-60b2",
+    "teamId": "nhl-colorado-avalanche",
+    "letter": "C",
+    "type": "alternate",
+    "description": "Blue C filled with mountain layers",
+    "source": "https://www.sportslogos.net/logos/view/893722027",
+    "checkedOn": "2026-12-30",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-30"
+      }
+    ],
+    "image": {
+      "original": "l-60b2.png",
+      "from": "https://content.sportslogos.net/logos/1/8/full/colorado-avalanche-jersey-2027-893722027.png",
+      "fingerprint": "60b16b6b7e0a685754d494651a5fdaeb06fd9aa9c77c17f71c91d5402180b3fd",
+      "small": true
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-4dc4",
+    "teamId": "nhl-colorado-avalanche",
+    "letter": "C",
+    "type": "alternate",
+    "description": "Burgundy C inside a mountain-shaped triangle",
+    "source": "https://www.sportslogos.net/logos/view/867102019",
+    "checkedOn": "2026-12-30",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-30"
+      }
+    ],
+    "image": {
+      "original": "l-4dc4.png",
+      "from": "https://content.sportslogos.net/logos/1/8/full/6710_colorado_avalanche-jersey-2019.png",
+      "fingerprint": "be3e68585e8b2ab0132da7aeef4fac3f7368403da769776f449fab7f81b0638a",
+      "small": true
+    },
+    "confirmation": null
+  },
+  {
+    "id": "l-0457",
+    "teamId": "nhl-dallas-stars",
+    "letter": "D",
+    "type": "alternate",
+    "description": "Neon green D over a map of a US state",
+    "source": "https://www.sportslogos.net/logos/view/1032322021",
+    "checkedOn": "2026-12-30",
+    "status": "approved",
+    "decisions": [
+      {
+        "action": "approved",
+        "date": "2026-12-30"
+      }
+    ],
+    "image": {
+      "original": "l-0457.png",
+      "from": "https://content.sportslogos.net/logos/1/10/full/3232_dallas_stars-jersey-2021.png",
+      "fingerprint": "cd1cf3657cc3ba597855fd85c35ddaa6d605b868f1ab6c39b68b5f3a884d37bd",
+      "small": true
+    },
+    "confirmation": null
+  }
+]

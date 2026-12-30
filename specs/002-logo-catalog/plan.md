@@ -74,12 +74,15 @@ catalog/
 ├── originals/            # Images as added
 ├── rules/                # Plain functions, no React or file access
 │   ├── types.ts
-│   ├── status.ts         # Status changes, confirmations and pairs
+│   ├── status.ts         # Status changes and confirming
+│   ├── pairs.ts          # Marking and deciding look-alikes
+│   ├── confirmation.ts   # Fingerprint of what the owner confirmed
 │   ├── readiness.ts      # What each logo still needs
 │   ├── validate.ts       # Missing details, repeats and team names in descriptions
 │   └── publish.ts        # Turns records into the quiz's logos.json
 ├── server/
-│   ├── service.ts        # Local requests from the page
+│   ├── http.ts           # Requests from the page, and refusing other sites
+│   ├── service.ts        # Reads and changes the catalog
 │   ├── files.ts          # Safe reading and writing
 │   └── normalize.ts      # Background removal, resizing and centering
 └── components/           # List, review, new logo and look-alike views
@@ -110,6 +113,6 @@ These need small edits to `specs/001-letter-logo-quiz/` during the build:
 
 ## Risks and Open Items
 
-- **Automatic background removal will not always work.** Photos, gradients and soft shadows need another version of the image. sharp has not been tried in this project yet.
-- **Official sources may lack some alternate and cap logos.** Those must be removed before launch.
-- **"Official" cannot be checked automatically.** The page records the address and refuses SportsLogos.net, but the owner judges the rest.
+- **Automatic background removal will not always work.** Photos, gradients and soft shadows need another version of the image. It works on drawn test shapes but has not been tried on real logos.
+- **Official sources lack many alternate and cap logos.** Other sources are allowed for those.
+- **Sources are not checked automatically.** The page records the address of each image, and the owner judges it.

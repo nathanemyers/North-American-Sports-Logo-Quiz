@@ -14,7 +14,7 @@ Shows the image as the quiz does, at phone and desktop size (FR-012), beside the
 
 | Control | Behavior |
 |---|---|
-| Add image | Choose or drop a file and enter its official web address. Makes the background transparent if needed, and shows the result next to the original on a checkered pattern, so anything left behind is easy to see. |
+| Add image | Choose or drop a file and enter the web address it came from. Makes the background transparent if needed, and shows the result next to the original on a checkered pattern, so anything left behind is easy to see. |
 | **Reject image** | Discards the image and keeps the record |
 | Edit details | Checks the description for team names before saving |
 | **Confirm** | Shown only with a real image. Lists what is being confirmed: right team, right letter, matches the description, no team or city name, nothing cut off. |
@@ -31,7 +31,7 @@ Asks for team, letter, type, description, source and date checked. Problems are 
 
 ## Look-alikes
 
-Shows each pair side by side at the same size, with **Keep both**, **Keep one**, **Keep neither** and a required reason. A pair can be decided only when both have real images. From a logo in Review, the owner can mark another with the same letter as a look-alike.
+Shows each pair side by side at the same size, with **Keep both**, **Keep only** (one button for each logo), **Keep neither** and a required reason. A pair can be decided only when both have real images. From a logo in Review, the owner can mark another with the same letter as a look-alike.
 
 ## Teams
 

@@ -42,7 +42,7 @@
 - [ ] T014 [P] Set theme colors that meet AA contrast, a visible focus outline, 44 pixel controls and reduced motion in `src/index.css` and `src/components/ui/`
 - [ ] T015 [P] Create the non-affiliation notice in `src/components/Notice.tsx` and show it on every screen from `src/App.tsx`
 
-**Checkpoint**: The catalog test passes with 191 teams and every qualifying logo in the inventory (95 today).
+**Checkpoint**: The catalog test passes with 191 teams and every approved logo in the catalog (108 today).
 
 ---
 
@@ -131,8 +131,8 @@
 
 These do not block building, but they do block a public launch.
 
-- [ ] T048 Approve where the real logo images come from, then replace the placeholders in `public/logos/` and check that every image matches its team and the single-letter rule (SC-003). Until T049 is done, only the project owner may play with them.
-- [ ] T049 As soon as the real images are in, and before anyone else plays, compare the look-alike logos at full size (Bears and Reds, Cubs cap and Chicago Fire) and record the decision in `specs/001-letter-logo-quiz/logo-inventory.md`. Remove one of any pair that cannot be told apart.
+- [ ] T048 Approve where the real logo images come from, then replace the placeholders in `public/logos/` and check that every image matches its team and the single-letter rule (SC-003).
+- [X] T049 Record the decision on look-alike logos in `specs/001-letter-logo-quiz/logo-inventory.md`. Decided 2026-12-30: look-alikes stay, and no logo is removed for looking like another.
 - [ ] T050 Record the rights decision in `content/rights-decision.json`
 - [ ] T051 Try the quiz with test players against SC-001 and SC-002, and record the results in `specs/001-letter-logo-quiz/checklists/validation.md`
 
@@ -145,7 +145,7 @@ These do not block building, but they do block a public launch.
 - **Polish** follows all three stories. T045 and T046 can start after Setup.
 - T010 needs T009. T011 needs T010. T012 needs T009 to T011.
 - T018 needs T008 and T013. T019 needs T018. T024 needs T017. T026 needs T018 and T024. T028 needs T019 and T025 to T027.
-- T049 needs T048. T051 needs T049, so test players only see real logos with one clear answer.
+- T049 is done. T051 needs T048, so test players only see real logos.
 
 ## Parallel Examples
 

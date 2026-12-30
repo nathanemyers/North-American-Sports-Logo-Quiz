@@ -72,7 +72,7 @@ After a round, a player looks back over the logos to see which teams they missed
 ### Edge Cases
 
 - Several teams use the same letter, such as C for the Bears, Cubs and Reds. Each logo must still have only one correct team.
-- Two teams' logos are too alike to tell apart: neither is used unless the question shows something that settles it.
+- Two teams' logos look alike: both are used. Telling them apart is part of the challenge, and each still has only one correct team.
 - Two teams share a nickname, such as the New York and San Francisco Giants: both are suggested by full name, and only the team the logo belongs to is correct.
 - Nothing matches what the player typed: they are told no team matches, and there is nothing to submit.
 - The player submits without picking a team: they are asked to pick one, and it does not count as a guess.
@@ -121,7 +121,7 @@ After a round, a player looks back over the logos to see which teams they missed
 
 - **FR-011**: A logo MUST qualify only if one letter is its dominant element. Added artwork is allowed. Another letter is allowed only if it is clearly secondary. A picture drawn in the shape of a letter MAY qualify. The project owner decides borderline cases, and those decisions are recorded in the [logo inventory](logo-inventory.md).
 - **FR-012**: Interlocking or equal-weight letters, such as the Yankees' NY, MUST NOT qualify.
-- **FR-013**: Primary, secondary, alternate, cap, helmet and batting practice logos MUST all be eligible if currently used by an active team. An announced team that has not started playing MAY be included if the project owner approves it.
+- **FR-013**: Primary, secondary, alternate, cap, helmet and batting practice logos MUST all be eligible if currently used by an active team. The project owner MAY also approve other current marks, such as jersey and merchandise logos. An announced team that has not started playing MAY be included if the project owner approves it.
 - **FR-014**: Each catalog entry MUST record the team, league, letter, logo type, source and date checked.
 - **FR-015**: The project owner MUST be able to remove any logo without affecting the rest of the game.
 

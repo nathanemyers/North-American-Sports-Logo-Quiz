@@ -4,8 +4,21 @@
     {
       "name": "quiz",
       "runtimeExecutable": "zsh",
-      "runtimeArgs": ["-c", "source ~/.nvm/nvm.sh && nvm use && npm run dev -- --port 5173 --strictPort"],
+      "runtimeArgs": [
+        "-c",
+        "source ~/.nvm/nvm.sh && nvm use && npm run dev -- --port 5173 --strictPort"
+      ],
       "port": 5173
+    },
+    {
+      "name": "catalog",
+      "runtimeExecutable": "zsh",
+      "runtimeArgs": [
+        "-c",
+        "source ~/.nvm/nvm.sh && nvm use && npm run catalog"
+      ],
+      "port": 5180,
+      "url": "http://127.0.0.1:5180"
     }
   ]
 }

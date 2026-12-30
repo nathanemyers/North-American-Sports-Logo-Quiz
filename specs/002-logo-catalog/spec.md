@@ -22,7 +22,7 @@ The owner takes a logo that is already approved but still has a placeholder, add
 
 **Acceptance Scenarios**:
 
-1. **Given** an approved logo with a placeholder, **When** the owner adds an image and records which official page it came from, **Then** the image is normalized to the standard size, and the logo is marked as needing confirmation, not as ready.
+1. **Given** an approved logo with a placeholder, **When** the owner adds an image and records which page it came from, **Then** the image is normalized to the standard size, and the logo is marked as needing confirmation, not as ready.
 2. **Given** a logo needing confirmation, **When** the owner reviews it, **Then** they see the image together with its team, league, letter, type, description and source.
 3. **Given** the image, team, letter and description all match, **When** the owner confirms the logo, **Then** it is ready, and the date of the confirmation is recorded.
 4. **Given** the description does not match the image or hints at the team, **When** the owner corrects it, **Then** the new description is checked for team names before the logo can be confirmed.
@@ -54,7 +54,9 @@ The owner finds a logo that is not in the catalog, records it as a candidate, an
 
 The owner compares logos that players could confuse and decides whether both can stay.
 
-**Why this priority**: Every question must have one correct answer. Only two possible pairs are known so far.
+**Owner's decision (2026-12-30)**: Look-alike logos are part of the challenge and stay in the quiz. Both known pairs are recorded as `keep both`. Looking like another team's logo is not a reason to remove one, so marking a pair is optional.
+
+**Why this priority**: The quiz works without it. Only two pairs were ever marked.
 
 **Independent Test**: Compare a known pair, decide to keep one, and check that only that logo stays in the quiz.
 
@@ -88,7 +90,7 @@ The owner rechecks logos over time, and updates or removes those that a team no 
 - One team has several logos with the same letter, such as the three Cubs C logos: each is a separate entry.
 - The same design exists in several colors: it is cataloged once.
 - An image is missing, cannot be opened or is a placeholder: the logo cannot be confirmed.
-- No official image can be found: the logo stays not ready. The owner can remove it with that reason and restore it if one turns up.
+- No usable image can be found: the logo stays not ready. The owner can remove it with that reason and restore it if one turns up.
 - Several logos need work: the owner can go from one to the next without returning to the full list, and can stop and carry on later.
 - An image already has a transparent background: it is only resized and centered.
 - An image's background cannot be removed cleanly, such as a photo or gradient: nothing is changed, and the owner is told to supply another version.
@@ -120,7 +122,7 @@ The owner rechecks logos over time, and updates or removes those that a team no 
 
 **Images and readiness**
 
-- **FR-009**: Each approved logo MUST have one image, taken from an official team or league source, such as a media page, brand guide or website. Where the image came from MUST be recorded, separately from the source that lists the logo.
+- **FR-009**: Each approved logo MUST have one image, preferably from an official team or league source, such as a media page, brand guide or website. Other sources are allowed (owner's decision, 2026-12-30). Where the image came from MUST be recorded, separately from the source that lists the logo.
 - **FR-010**: An approved logo MUST count as ready only when it has a real image, the owner has confirmed that image against the entry, and it is not in an undecided look-alike pair.
 - **FR-011**: Changing a logo's image, team, letter or description MUST cancel its confirmation.
 - **FR-020**: Every image MUST be normalized to the same square size. The whole logo MUST be centered and as large as fits inside the same margin on every image, without being stretched or cropped.
@@ -141,7 +143,7 @@ The owner rechecks logos over time, and updates or removes those that a team no 
 ### Key Entities
 
 - **Logo**: One design used by one team, with its letter, type, description, source, date checked, status and image.
-- **Image**: The picture shown to players, in the standard size with a transparent background. It keeps its original, the official page it came from, and whether it is a placeholder.
+- **Image**: The picture shown to players, in the standard size with a transparent background. It keeps its original, the page it came from, and whether it is a placeholder.
 - **Confirmation**: The owner's record that an image matches its entry, with a date. It ends when the logo changes.
 - **Decision**: An approval, rejection or removal, with its date and reason.
 - **Look-alike pair**: Two logos that players could confuse, with the owner's decision about them.
@@ -152,7 +154,7 @@ The owner rechecks logos over time, and updates or removes those that a team no 
 ### Measurable Outcomes
 
 - **SC-001**: Every logo shown to players has a real image that the owner has confirmed.
-- **SC-002**: The owner can review and confirm a logo whose image is already added in under 1 minute, so all 95 take less than 2 hours.
+- **SC-002**: The owner can review and confirm a logo whose image is already added in under 1 minute, so all 108 take less than 2 hours.
 - **SC-003**: The owner can add a new candidate in under 3 minutes.
 - **SC-004**: In a test with deliberately bad entries, 100% of missing details, unknown teams, repeated sources and exact team names in descriptions are caught.
 - **SC-005**: Every decision about a logo made after this feature starts can be looked up with its date, and with its reason where one is required.
@@ -164,8 +166,8 @@ The owner rechecks logos over time, and updates or removes those that a team no 
 
 - The project owner is the only person who catalogs logos. No accounts or permissions are needed.
 - This spec covers how logos are cataloged. The [quiz spec](../001-letter-logo-quiz/spec.md) still sets which logos qualify and how they are played. Its tasks T048 (real images) and T049 (look-alikes) are carried out through this feature.
-- SportsLogos.net stays the listing source for existing entries. It shows that a logo exists and is current, but images are not taken from it.
-- Some alternate and cap logos may have no official image available, so fewer than 95 logos may be in the quiz at launch.
+- SportsLogos.net stays the listing source for existing entries. It shows that a logo exists and is current, and images may be taken from it when no official one is found.
+- Some logos may have no usable image available, so fewer than 108 logos may be in the quiz at launch.
 - The exact image size and margin are set in the plan. They must look sharp at the largest size the quiz shows.
 - "Same size" means the same square and margin. Logos are not adjusted by eye to look equally heavy.
 - The review page is used on a computer. It does not need to work on a phone, but it shows how images look at phone size.

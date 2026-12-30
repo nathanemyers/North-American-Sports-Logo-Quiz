@@ -1,0 +1,7 @@
+@import "../src/index.css";
+@source ".";
+
+/* Makes transparent areas easy to see. */
+.checkered {
+  background: repeating-conic-gradient(#d1d5db 0% 25%, #fff 0% 50%) 0 0 / 16px 16px;
+}
