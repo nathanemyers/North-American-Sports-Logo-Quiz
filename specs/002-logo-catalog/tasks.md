@@ -136,7 +136,7 @@
 
 These use the finished page and do not block building it.
 
-- [ ] T048 Add and confirm images for the approved logos on the review page, and remove those with no usable image, so every approved logo in `catalog/logos.json` has a real image. This completes T048 in the quiz's task list.
+- [X] T048 Add and confirm images for the approved logos on the review page, and remove those with no usable image, so every approved logo in `catalog/logos.json` has a real image. This completes T048 in the quiz's task list.
 - [X] T049 Record the starting look-alike pairs in `catalog/pairs.json`. Decided 2026-12-30: keep both logos of each pair. This completes T049 in the quiz's task list.
 - [ ] T050 Ask someone else to spot check 20 logos (SC-006). Record the results in `specs/002-logo-catalog/checklists/validation.md`.
 

@@ -131,7 +131,7 @@
 
 These do not block building, but they do block a public launch.
 
-- [ ] T048 Approve where the real logo images come from, then replace the placeholders in `public/logos/` and check that every image matches its team and the single-letter rule (SC-003).
+- [X] T048 Approve where the real logo images come from, then replace the placeholders in `public/logos/` and check that every image matches its team and the single-letter rule (SC-003).
 - [X] T049 Record the decision on look-alike logos in `specs/001-letter-logo-quiz/logo-inventory.md`. Decided 2026-12-30: look-alikes stay, and no logo is removed for looking like another.
 - [ ] T050 Record the rights decision in `content/rights-decision.json`
 - [ ] T051 Try the quiz with test players against SC-001 and SC-002, and record the results in `specs/001-letter-logo-quiz/checklists/validation.md`
