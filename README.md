@@ -1,7 +1,7 @@
 # Letter Logo Quiz
 
-A web quiz about naming North American sports teams from their single-letter logos. The quiz itself is
-not built yet. The logo catalog behind it is.
+A web quiz about naming North American sports teams from their single-letter logos. It has 107 logos
+from eight leagues. Players guess, pass or buy a hint, and can come back to an unfinished round.
 
 This project is not affiliated with or endorsed by any team or league. Logos belong to their owners.
 
@@ -28,6 +28,22 @@ npx playwright install
 | `npm run check` | Runs the type check and every test |
 | `npm run check:launch` | Lists what still blocks a public launch |
 | `npm run build` | Builds the public site into `dist/` |
+
+## Change the rules
+
+Everything about points is in `src/game/rules.ts`. The start page, buttons and scoring follow it.
+
+- **Point values**: change `correct`, `wrong` or `pass`. Use a negative number to take points away.
+- **Hint cost**: change `cost` on the hint. It is a positive number, and is taken off the score.
+- **New hint**: add an entry to `hints` with its own `id`, `label`, `cost` and `reveal`. `reveal` gets the
+  logo and its team, and returns the text to show. For example, a hint for the city:
+
+  ```ts
+  { id: "city", label: "City", cost: 4, reveal: (_logo, team) => team.location || "None" }
+  ```
+
+A round already in progress keeps the points and costs it was played with. Some tests check today's
+values on purpose, so update them too, along with FR-022 in the quiz spec.
 
 ## The logo catalog
 

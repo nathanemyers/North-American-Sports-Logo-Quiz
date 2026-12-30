@@ -248,7 +248,7 @@ function Preview({ logo, title, size }: { logo: LogoView; title: string; size: n
   return (
     <figure className="grid gap-1.5">
       <figcaption className="text-sm font-medium">{title}</figcaption>
-      <div className="rounded-lg border bg-background">
+      <div className="rounded-lg bg-logo-panel">
         <img
           src={imageUrl(logo)}
           alt={logo.image ? logo.description : `Placeholder letter ${logo.letter}`}

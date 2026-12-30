@@ -13,7 +13,7 @@ Every screen shows the notice that the site is not affiliated with or endorsed b
 
 ## Question
 
-Always shows the logo, position ("12 of 95"), score and **End round**.
+Always shows the logo, position ("12 of 107"), score and **End round**.
 
 | Control | Behavior |
 |---|---|
@@ -27,11 +27,14 @@ Always shows the logo, position ("12 of 95"), score and **End round**.
 - Escape closes the suggestions. Changing the text clears the picked team.
 - When nothing matches, the list says "No teams match".
 - The number of suggestions is announced to screen readers.
+- Logos sit on one medium gray panel, so both white and black ones can be seen.
+- A logo whose image fails to load is skipped, and the player is told. If the site cannot be reached at all, the round waits and offers **Try again**, so a lost connection does not use up the logos.
 - After a guess or pass, the controls are replaced by the result, points, team, league and **Continue**.
 
 ## Review
 
 - Shows the final score and every logo played, with team, league, result, hint bought and net points.
+- A hint bought for a logo left unanswered is listed under the logos, so the points add up.
 - Logos whose image failed to load are left out. A logo since removed from the catalog shows "Logo no longer available" with its result and points.
 - **Play again** starts a new round.
 

@@ -13,8 +13,11 @@ const picture = () =>
     .toBuffer()
 
 const heading = (page: Page) => page.getByRole("heading", { level: 1 })
-const noProblems = async (page: Page) =>
+const noProblems = async (page: Page) => {
+  // A button that is still fading in would fail the contrast check.
+  await page.evaluate(() => Promise.allSettled(document.getAnimations().map((each) => each.finished)))
   expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([])
+}
 
 /** Presses Tab until the control has focus, as someone without a mouse would. */
 async function tabTo(page: Page, control: Locator) {

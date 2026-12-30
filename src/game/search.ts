@@ -13,14 +13,19 @@ function words(text: string): string[] {
     .filter(Boolean)
 }
 
+/** Whether enough has been typed to look for a team. */
+export function canSearch(query: string): boolean {
+  return words(query).join("").length >= MIN_QUERY_LENGTH
+}
+
 /**
  * Finds teams whose full name matches from the start of any word, or whose
  * short name starts with the text. Spaces are ignored when comparing, so
  * "tigercats" and "tiger cats" both find the Tiger-Cats.
  */
 export function findTeams(query: string, teams: Team[]): Team[] {
+  if (!canSearch(query)) return []
   const typed = words(query).join("")
-  if (typed.length < MIN_QUERY_LENGTH) return []
 
   return teams
     .filter((team) => {
