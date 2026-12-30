@@ -101,6 +101,11 @@ async function answer(
     }
   }
 
+  const team = /^\/api\/teams\/([a-z0-9-]+)$/.exec(pathname)
+  if (method === "PATCH" && team) {
+    return { body: await catalog.renameTeam(team[1], await readBody(request)) }
+  }
+
   const match = /^\/api\/logos\/(l-[0-9a-f]{4})(?:\/([a-z]+))?$/.exec(pathname)
   if (!match) throw new HttpError(404, "Not found.")
   const [, id, part] = match

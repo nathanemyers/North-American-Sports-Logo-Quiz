@@ -121,7 +121,7 @@
 - [ ] T042 [P] Run axe on every screen, dialog and open suggestion list in `tests/e2e/accessibility.spec.ts`
 - [ ] T043 [P] Play with only the keyboard, at phone size and at 320 pixels wide in `tests/e2e/devices.spec.ts`
 - [ ] T044 [P] Check in `tests/e2e/no-spoilers.spec.ts` that visible text, descriptions, image names and the title never show the correct team before an answer
-- [ ] T045 [P] Create `content/rights-decision.json` as pending and `scripts/check-launch.ts`, which fails while the decision is pending or any placeholder image remains
+- [X] T045 [P] Create `content/rights-decision.json` as pending and `scripts/check-launch.ts`, which fails while the decision is pending or any placeholder image remains
 - [ ] T046 [P] Write `README.md` with setup, commands, and how to change point values, add a hint type and remove a logo
 - [ ] T047 Run every scenario in quickstart.md, do a manual keyboard and screen reader check, and record the results in `specs/001-letter-logo-quiz/checklists/validation.md`
 

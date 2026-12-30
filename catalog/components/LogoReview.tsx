@@ -8,7 +8,7 @@ import { DecisionForm } from "./DecisionForm"
 import { DetailsEditor } from "./DetailsEditor"
 import { ImageEditor } from "./ImageEditor"
 import { MarkLookAlike } from "./MarkLookAlike"
-import { capitalize, Problems, StateBadge } from "./parts"
+import { capitalize, Problems, StateBadge, today } from "./parts"
 
 const CHECKS = [
   "It is the right team and the right letter.",
@@ -27,6 +27,7 @@ type Props = {
   onDecide: (action: Action, reason: string) => Promise<Problem[]>
   onMark: (otherId: string) => Promise<Problem[]>
   onNext: () => void
+  onStillCurrent: (checkedOn: string) => Promise<Problem[]>
   onCorrect: (changes: Partial<LogoDetails>) => Promise<Problem[]>
   onAddImage: (file: File, from: string) => Promise<Problem[]>
   onRejectImage: () => Promise<Problem[]>
@@ -43,6 +44,7 @@ export function LogoReview({
   onDecide,
   onMark,
   onNext,
+  onStillCurrent,
   onCorrect,
   onAddImage,
   onRejectImage,
@@ -50,6 +52,7 @@ export function LogoReview({
 }: Props) {
   const [editing, setEditing] = useState(false)
   const [problems, setProblems] = useState<Problem[]>([])
+  const [checkProblems, setCheckProblems] = useState<Problem[]>([])
   const editButton = useRef<HTMLButtonElement>(null)
   const team = teams.find((team) => team.id === logo.teamId)
 
@@ -190,14 +193,21 @@ export function LogoReview({
                     {logo.due && " (due for a check)"}
                   </Detail>
                 </dl>
-                <Button
-                  ref={editButton}
-                  variant="outline"
-                  className="justify-self-start"
-                  onClick={() => setEditing(true)}
-                >
-                  Edit details
-                </Button>
+                <Problems problems={checkProblems} />
+                <div className="flex flex-wrap gap-2">
+                  <Button ref={editButton} variant="outline" onClick={() => setEditing(true)}>
+                    Edit details
+                  </Button>
+                  {logo.status === "approved" && (
+                    <Button
+                      variant="outline"
+                      disabled={busy}
+                      onClick={async () => setCheckProblems(await onStillCurrent(today()))}
+                    >
+                      Still current
+                    </Button>
+                  )}
+                </div>
               </>
             )}
           </section>

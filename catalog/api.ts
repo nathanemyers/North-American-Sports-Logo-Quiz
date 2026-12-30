@@ -1,4 +1,4 @@
-import type { Action, LogoDetails, LogoView, PairDecision, Problem, Snapshot } from "./rules/types"
+import type { Action, LogoDetails, LogoView, PairDecision, Problem, Snapshot, TeamNames } from "./rules/types"
 
 export type Outcome = { snapshot: Snapshot } | { problems: Problem[] }
 
@@ -64,6 +64,7 @@ export const api = {
   discardImage: (id: string) => send("DELETE", `/logos/${id}/image`),
   markPair: (firstId: string, secondId: string) =>
     send("POST", "/pairs", { logoIds: [firstId, secondId] }),
+  renameTeam: (id: string, names: TeamNames) => send("PATCH", `/teams/${id}`, names),
   decidePair: (id: string, choice: PairChoice) => send("PATCH", `/pairs/${id}`, choice),
   confirm: (id: string, key: string) => send("POST", `/logos/${id}/confirmation`, { key }),
 }

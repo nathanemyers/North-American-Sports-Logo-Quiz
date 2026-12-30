@@ -1,5 +1,5 @@
 import { LOGO_TYPES, type Team } from "../../src/game/types.ts"
-import type { LogoDetails, LogoRecord, Problem } from "./types.ts"
+import type { LogoDetails, LogoRecord, Problem, TeamNames } from "./types.ts"
 
 const plain = (text: string) =>
   text
@@ -90,6 +90,28 @@ export function checkDetails(details: LogoDetails, context: Context): Problem[] 
     add("checkedOn", "The date cannot be in the future.")
   }
 
+  return problems
+}
+
+/** Everything wrong with a team's new names. */
+export function checkTeamNames(names: TeamNames, id: string, teams: Team[]): Problem[] {
+  const problems: Problem[] = []
+  const add = (field: keyof TeamNames, message: string) => problems.push({ field, message })
+
+  if (!plain(names.name)) {
+    add("name", "Enter the team's full name.")
+  } else if (teams.some((team) => team.id !== id && plain(team.name) === plain(names.name))) {
+    add("name", "Another team already has this name.")
+  }
+  if (!names.name.includes(names.location)) {
+    add("location", "The location must be part of the full name. Leave it empty if there is none.")
+  }
+  if (!names.name.includes(names.nickname)) {
+    add("nickname", "The nickname must be part of the full name. Leave it empty if there is none.")
+  }
+  if (names.shortNames.some((short) => !plain(short))) {
+    add("shortNames", "Each short name needs a letter or number.")
+  }
   return problems
 }
 

@@ -5,6 +5,7 @@ import { LookAlikes } from "./components/LookAlikes"
 import { LogoList } from "./components/LogoList"
 import { LogoReview } from "./components/LogoReview"
 import { NewLogo } from "./components/NewLogo"
+import { Teams } from "./components/Teams"
 import { Problems } from "./components/parts"
 import { applyFilters, NO_FILTERS, nextLogo, type Filters } from "./filters"
 import type { Action, Problem, Snapshot } from "./rules/types"
@@ -128,6 +129,9 @@ export function App() {
             save(api.markPair(logo.id, otherId), "Marked as look-alikes. Neither is ready until you decide.")
           }
           onNext={() => openNext(snapshot)}
+          onStillCurrent={(checkedOn) =>
+            save(api.correct(logo.id, { checkedOn }), "Still current. The date checked is now today.")
+          }
           onCorrect={(changes) => save(api.correct(logo.id, changes), "Details saved.")}
           onAddImage={(file, from) =>
             save(api.addImage(logo.id, file, from), "Image added. Check it, then confirm the logo.")
@@ -164,6 +168,24 @@ export function App() {
             save(api.decidePair(id, choice), "Decision saved.", () => heading.current?.focus())
           }
         />
+      ) : openId === "teams" ? (
+        <Teams
+          snapshot={snapshot}
+          busy={busy}
+          heading={heading}
+          onRename={(id, names) =>
+            save(api.renameTeam(id, names), "", (now) => {
+              const left = now.logos.filter(
+                (logo) => logo.teamId === id && logo.need === "confirmation",
+              ).length
+              setMessage(
+                left === 0
+                  ? "Team saved."
+                  : `Team saved. ${left === 1 ? "1 logo needs" : `${left} logos need`} confirming.`,
+              )
+            })
+          }
+        />
       ) : (
         <>
           <h1 ref={heading} tabIndex={-1} className="text-2xl font-semibold outline-none">
@@ -179,6 +201,11 @@ export function App() {
               Look-alikes
             </a>{" "}
             ({undecided} to decide)
+          </p>
+          <p>
+            <a href="#teams" className="underline">
+              Teams
+            </a>
           </p>
           {openId && <p>That logo is not in the catalog.</p>}
           <LogoList

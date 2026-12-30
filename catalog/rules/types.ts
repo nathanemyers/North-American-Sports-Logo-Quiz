@@ -46,6 +46,9 @@ export type LogoRecord = LogoDetails & {
   confirmation: Confirmation | null
 }
 
+/** The names of a team that the owner can change. */
+export type TeamNames = Pick<Team, "name" | "location" | "nickname" | "shortNames">
+
 export type PairDecision = "keep both" | "keep one" | "keep neither"
 
 export type LookAlikePair = {

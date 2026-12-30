@@ -114,9 +114,9 @@
 
 **Independent Test**: Mark one logo as still current, replace another's image and remove a third. The records and quiz data show all three.
 
-- [ ] T040 [US4] Add the due-for-a-check filter to `catalog/components/LogoList.tsx` and **Still current** to `catalog/components/LogoReview.tsx`, changing only the date checked
-- [ ] T041 [US4] Add changing a team's names to `catalog/server/service.ts` and `catalog/components/Teams.tsx`. List descriptions that now give the team away, and void that team's confirmations.
-- [ ] T042 [US4] Test rechecking, replacing, removing, restoring and renaming a team in `tests/e2e/catalog/upkeep.spec.ts`
+- [X] T040 [US4] Add the due-for-a-check filter to `catalog/components/LogoList.tsx` and **Still current** to `catalog/components/LogoReview.tsx`, changing only the date checked
+- [X] T041 [US4] Add changing a team's names to `catalog/server/service.ts` and `catalog/components/Teams.tsx`. List descriptions that now give the team away, and void that team's confirmations.
+- [X] T042 [US4] Test rechecking, replacing, removing, restoring and renaming a team in `tests/e2e/catalog/upkeep.spec.ts`
 
 **Checkpoint**: All four stories work.
 
@@ -124,11 +124,11 @@
 
 ## Phase 7: Polish and Launch Checks
 
-- [ ] T043 [P] Make `scripts/check-launch.ts` fail and list every logo that is not ready. Create the script if the quiz's T045 has not been done yet, and otherwise extend it.
-- [ ] T044 [P] Test in `tests/unit/catalog/public-build.test.ts` that the built site contains no review page, records or originals
-- [ ] T045 [P] Run axe on every view and complete a review with only the keyboard in `tests/e2e/catalog/accessibility.spec.ts`
-- [ ] T046 Describe the review page and how to add, confirm and remove a logo in `README.md`
-- [ ] T047 Run every scenario in quickstart.md, time adding and confirming a logo against SC-002 and SC-003, and record the results in `specs/002-logo-catalog/checklists/validation.md`
+- [X] T043 [P] Make `scripts/check-launch.ts` fail and list every logo that is not ready. Create the script if the quiz's T045 has not been done yet, and otherwise extend it.
+- [X] T044 [P] Test in `tests/unit/catalog/public-build.test.ts` that the built site contains no review page, records or originals
+- [X] T045 [P] Run axe on every view and complete a review with only the keyboard in `tests/e2e/catalog/accessibility.spec.ts`
+- [X] T046 Describe the review page and how to add, confirm and remove a logo in `README.md`
+- [X] T047 Run every scenario in quickstart.md, time adding and confirming a logo against SC-002 and SC-003, and record the results in `specs/002-logo-catalog/checklists/validation.md`
 
 ---
 

@@ -1,7 +1,5 @@
 # Quickstart: Logo Catalog
 
-These commands will work once the feature is built.
-
 ```bash
 npm install
 ```
@@ -16,7 +14,7 @@ npm run catalog
 
 | # | Do this | Expect | Covers |
 |---|---|---|---|
-| 1 | Open the page for the first time | 95 approved logos that all need an image, and 3 rejected | FR-006, FR-016 |
+| 1 | Open the page | Totals by league and overall, and the 3 logos rejected in the first review | FR-006, FR-016 |
 | 2 | Add an image to a logo | It is square, centered, transparent, and needs confirmation | FR-009, FR-020 to FR-022 |
 | 3 | Add a JPEG with a white background and white inside the letter | The background becomes transparent, and the white inside stays | FR-021 |
 | 4 | Confirm the logo, then open the quiz locally | The logo is ready, and the quiz shows it | FR-010 |
@@ -29,4 +27,6 @@ npm run catalog
 | 11 | Remove a logo, then restore it | Its history is kept, and it returns as a candidate | FR-004, FR-015 |
 | 12 | Close the page partway and reopen it | Finished work is still there | FR-018 |
 | 13 | Run `npm run build` | The output has no catalog page, records or originals | FR-017 |
-| 14 | Run `npm run check:launch` | It fails and lists the logos that are not ready | FR-014 |
+| 14 | Run `npm run check:launch` | It fails and lists the logos that are not ready, or says that the rights decision is missing | FR-014 |
+| 15 | Mark a logo that is due for a check as still current | Only its date checked changes | FR-015, FR-016 |
+| 16 | Change a team's nickname to a word in its logo's description | The description is listed for correction, and the logo needs confirming again | FR-008, FR-011 |

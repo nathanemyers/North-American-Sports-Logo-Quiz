@@ -12,6 +12,9 @@ export const NEEDS: Record<Need, { label: string; icon: LucideIcon }> = {
   ready: { label: "Ready", icon: Check },
 }
 
+/** Today on this computer. Swedish dates are written as YYYY-MM-DD. */
+export const today = () => new Date().toLocaleDateString("sv-SE")
+
 export const capitalize = (text: string) => text[0].toUpperCase() + text.slice(1)
 
 export function StateBadge({ logo }: { logo: LogoView }) {

@@ -18,8 +18,9 @@ import {
   type PairDecision,
   type Problem,
   type Snapshot,
+  type TeamNames,
 } from "../rules/types.ts"
-import { checkDetails, checkImageAddress } from "../rules/validate.ts"
+import { checkDetails, checkImageAddress, checkTeamNames } from "../rules/validate.ts"
 import { CatalogFiles } from "./files.ts"
 import { fingerprintOf, normalize } from "./normalize.ts"
 import { makePlaceholder } from "./placeholder.ts"
@@ -47,6 +48,25 @@ function readDetails(
     return [field, value.trim()]
   })
   return Object.fromEntries(entries) as LogoDetails
+}
+
+/** Takes a team's names out of a request. Names that are left out stay as they are. */
+function readNames(given: Partial<TeamNames>, team: Team): TeamNames {
+  const read = (field: "name" | "location" | "nickname") => {
+    const value = given[field] ?? team[field]
+    if (typeof value !== "string") refuse(field, "Enter text.")
+    return value.trim()
+  }
+  const shortNames: unknown = given.shortNames ?? team.shortNames
+  if (!Array.isArray(shortNames) || !shortNames.every((short) => typeof short === "string")) {
+    refuse("shortNames", "Enter text.")
+  }
+  return {
+    name: read("name"),
+    location: read("location"),
+    nickname: read("nickname"),
+    shortNames: [...new Set(shortNames.map((short: string) => short.trim()))],
+  }
 }
 
 /** A random id, so it says nothing about the team. */
@@ -278,6 +298,31 @@ export function createCatalog({
         if (problems.length > 0) throw new Refused(problems)
         const team = context.teams.find((team) => team.id === logo.teamId)
         return confirm(logo, team, shownKey, today())
+      })
+    },
+
+    /** Changes a team's names. All its logos then have to be confirmed again. */
+    renameTeam(id: string, given: Partial<TeamNames>) {
+      return inTurn(async () => {
+        const [logos, teams] = await Promise.all([readLogos(), readTeams()])
+        const team = teams.find((team) => team.id === id)
+        if (!team) refuse("", "This team is not in the list.")
+        const names = readNames(given, team)
+        const problems = checkTeamNames(names, id, teams)
+        if (problems.length > 0) throw new Refused(problems)
+        const renamed: Team = { ...team, ...names }
+        if (JSON.stringify(renamed) === JSON.stringify(team)) return snapshot()
+
+        // The records come first. If saving stops there, nothing counts as ready by mistake.
+        await files.saveJson(
+          RECORDS,
+          logos.map((logo) => (logo.teamId === id ? { ...logo, confirmation: null } : logo)),
+        )
+        await files.saveJson(
+          TEAMS,
+          teams.map((other) => (other === team ? renamed : other)),
+        )
+        return snapshot()
       })
     },
 

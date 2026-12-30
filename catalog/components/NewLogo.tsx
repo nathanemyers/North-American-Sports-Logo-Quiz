@@ -5,7 +5,7 @@ import { Input } from "@/components/ui/input"
 import type { NewDetails } from "../api"
 import type { Problem, Snapshot } from "../rules/types"
 import { DETAIL_FIELDS, DetailsFields } from "./DetailsFields"
-import { capitalize, Field, Problems } from "./parts"
+import { capitalize, Field, Problems, today } from "./parts"
 
 type Props = {
   snapshot: Snapshot
@@ -21,8 +21,7 @@ export function NewLogo({ snapshot, busy, heading, onRecord }: Props) {
     type: "",
     description: "",
     source: "",
-    // Swedish dates are written as YYYY-MM-DD.
-    checkedOn: new Date().toLocaleDateString("sv-SE"),
+    checkedOn: today(),
   })
   const [problems, setProblems] = useState<Problem[]>([])
   const elsewhere = problems.filter(

@@ -12,6 +12,7 @@ const saved = async (): Promise<Problem[]> => []
 function show(changes: Partial<LogoView> = {}, handlers = {}) {
   const props = {
     onNext: vi.fn(),
+    onStillCurrent: vi.fn(async (): Promise<Problem[]> => []),
     onMark: vi.fn(saved),
     onDecide: vi.fn(saved),
     logos: [] as LogoView[],
