@@ -45,7 +45,7 @@ The catalog test fails if any of these is untrue:
 - `source` is a web address and `checkedOn` is a real date.
 - Every image file exists, and there are no unused image files.
 - `id` and `image` do not contain a team name or location.
-- `description` does not contain the team's name, nickname, location or any short name, in singular or plural form ("falcon" fails for the Falcons). Related words such as "flaming" for the Flames need a check by eye.
+- `description` does not contain the team's name, nickname, location or any short name, in singular or plural form ("falcon" fails for the Falcons). Names of three letters or fewer, such as "A's", must match as written. Related words such as "flaming" for the Flames need a check by eye.
 - `name` contains the `nickname` and the `location` when they are not empty.
 - Typing the full name, nickname or any short name finds the team.
 - The logos match the entries in [logo-inventory.csv](../logo-inventory.csv) whose status starts with `qualifies`. The expected number is counted from that file, not fixed at 95.

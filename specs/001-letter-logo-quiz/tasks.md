@@ -33,11 +33,11 @@
 
 **Purpose**: The catalog, rules and theme that every story needs. No story can start before this is done.
 
-- [ ] T008 Define the Team, Logo, Rules, Round and Result types in `src/game/types.ts`, following `Team`, `Logo`, `Round` and `Result` in data-model.md
-- [ ] T009 [P] Create `src/data/teams.json` with every team in the inventory's league lists (NFL 32, NBA 30, MLB 30, NHL 32, MLS 30, WNBA 16, CFL 9, PWHL 12). Follow data-model.md for `Team.id`, `Team.league`, `Team.name`, `Team.location`, `Team.nickname` and `Team.shortNames`.
-- [ ] T010 Create `src/data/logos.json` with every entry in logo-inventory.csv whose status starts with `qualifies`. Check each description by eye for words that hint at the team. Follow data-model.md for `Logo.id`, `Logo.teamId`, `Logo.letter`, `Logo.image`, `Logo.description`, `Logo.type`, `Logo.source` and `Logo.checkedOn`.
-- [ ] T011 Create `scripts/make-placeholders.ts` and use it to generate a clearly marked placeholder letter for each logo in `public/logos/`. It must never overwrite an existing image.
-- [ ] T012 Test every validation rule in contracts/catalog-format.md in `tests/unit/catalog.test.ts`, counting the expected logos from logo-inventory.csv
+- [X] T008 Define the Team, Logo, Rules, Round and Result types in `src/game/types.ts`, following `Team`, `Logo`, `Round` and `Result` in data-model.md
+- [X] T009 [P] Create `src/data/teams.json` with every team in the inventory's league lists (NFL 32, NBA 30, MLB 30, NHL 32, MLS 30, WNBA 16, CFL 9, PWHL 12). Follow data-model.md for `Team.id`, `Team.league`, `Team.name`, `Team.location`, `Team.nickname` and `Team.shortNames`.
+- [X] T010 Create `src/data/logos.json` with every entry in logo-inventory.csv whose status starts with `qualifies`. Check each description by eye for words that hint at the team. Follow data-model.md for `Logo.id`, `Logo.teamId`, `Logo.letter`, `Logo.image`, `Logo.description`, `Logo.type`, `Logo.source` and `Logo.checkedOn`.
+- [X] T011 Create `scripts/make-placeholders.ts` and use it to generate a clearly marked placeholder letter for each logo in `public/logos/`. It must never overwrite an existing image.
+- [X] T012 Test every validation rule in contracts/catalog-format.md in `tests/unit/catalog.test.ts`, counting the expected logos from logo-inventory.csv
 - [ ] T013 [P] Define the point values and the hint type list in `src/game/rules.ts`, following the Rules table in data-model.md. Include the league hint so its cost has one home.
 - [ ] T014 [P] Set theme colors that meet AA contrast, a visible focus outline, 44 pixel controls and reduced motion in `src/index.css` and `src/components/ui/`
 - [ ] T015 [P] Create the non-affiliation notice in `src/components/Notice.tsx` and show it on every screen from `src/App.tsx`
@@ -55,7 +55,7 @@
 ### Game rules
 
 - [ ] T016 [P] [US1] Order logos by letter, with random order inside each letter, in `src/game/order.ts`
-- [ ] T017 [P] [US1] Find teams for the autocomplete box in `src/game/search.ts`, following "Guessing a team" in research.md
+- [X] T017 [P] [US1] Find teams for the autocomplete box in `src/game/search.ts`, following "Guessing a team" in research.md
 - [ ] T018 [US1] Implement start, guess, pass, image failure, continue, end round and the calculated score in `src/game/round.ts`, following the states table in data-model.md and `Round.order`, `Round.position`, `Round.results`, `Round.hints`, `Result.logoId`, `Result.outcome`, `Result.guessTeamId` and `Result.points` there
 - [ ] T019 [US1] Save, load, check and delete the unfinished round in `src/game/storage.ts`, following "Loading a saved round" and `Round.version` in data-model.md. The game must still work when storage is blocked.
 

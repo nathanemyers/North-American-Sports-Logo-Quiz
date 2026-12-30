@@ -41,7 +41,7 @@ Cleveland Sirens (starting in 2028, approved by the project owner).
 | F | Atlanta Falcons | Bird of prey drawn in the shape of an F | Primary | [view](https://www.sportslogos.net/logos/view/299) |
 | B | Baltimore Ravens | Slanted purple and gold B | Alternate | [view](https://www.sportslogos.net/logos/view/315) |
 | C | Chicago Bears | Orange wishbone C | Helmet | [view](https://www.sportslogos.net/logos/view/16933452002) |
-| B | Cincinnati Bengals | Tiger-striped B | Primary | [view](https://www.sportslogos.net/logos/view/15420492021) |
+| B | Cincinnati Bengals | Orange B with black stripes | Primary | [view](https://www.sportslogos.net/logos/view/15420492021) |
 | G | Green Bay Packers | White G in a green oval | Primary | [view](https://www.sportslogos.net/logos/view/dcy03myfhffbki5d7il3) |
 | H | Houston Texans | Ornate H with a star | Alternate | [view](https://www.sportslogos.net/logos/view/15777972024) |
 | C | Indianapolis Colts | Blue C with a state-shaped cutout | Alternate | [view](https://www.sportslogos.net/logos/view/15868532020) |
@@ -63,7 +63,7 @@ Cleveland Sirens (starting in 2028, approved by the project owner).
 | P | Indiana Pacers | P with a basketball in motion | Alternate | [view](https://www.sportslogos.net/logos/view/22443882026) |
 | L | Los Angeles Lakers | Purple L over a basketball | Alternate | [view](https://www.sportslogos.net/logos/view/g4it82hxi9dg55krqieloy4io) |
 | M | Milwaukee Bucks | Small M inside a basketball | Alternate | [view](https://www.sportslogos.net/logos/view/22599292016) |
-| N | New Orleans Pelicans | N in a wheel-like ball that may also read as an O | Alternate | [view](https://www.sportslogos.net/logos/view/496230882014) |
+| N | New Orleans Pelicans | N in a wheel-like ball | Alternate | [view](https://www.sportslogos.net/logos/view/496230882014) |
 
 ### MLB
 
@@ -88,7 +88,7 @@ Cleveland Sirens (starting in 2028, approved by the project owner).
 | D | Detroit Tigers | Old English D | Primary | [view](https://www.sportslogos.net/logos/view/5989642016) |
 | H | Houston Astros | White H on an orange star | Alternate | [view](https://www.sportslogos.net/logos/view/492967532013) |
 | A | Houston Astros | Navy A with a shooting star | Cap | [view](https://www.sportslogos.net/logos/view/492939022025) |
-| A | Los Angeles Angels | Red A with a halo | Primary | [view](https://www.sportslogos.net/logos/view/652143892016) |
+| A | Los Angeles Angels | Red A with a ring around its tip | Primary | [view](https://www.sportslogos.net/logos/view/652143892016) |
 | M | Miami Marlins | M with a leaping billfish | Alternate | [view](https://www.sportslogos.net/logos/view/363742192019) |
 | F | Miami Marlins | F with a billfish wrapped around it | Cap | [view](https://www.sportslogos.net/logos/view/363717712026) |
 | M | Milwaukee Brewers | M on a map of a US state | Alternate | [view](https://www.sportslogos.net/logos/view/6481722020) |
@@ -103,7 +103,7 @@ Cleveland Sirens (starting in 2028, approved by the project owner).
 | T | Texas Rangers | Cream block T on maroon | Cap | [view](https://www.sportslogos.net/logos/view/7792642026) |
 | T | Toronto Blue Jays | T mostly covered by a maple leaf | Cap | [view](https://www.sportslogos.net/logos/view/7828432024) |
 | W | Washington Nationals | Curly script W | Cap | [view](https://www.sportslogos.net/logos/view/k05xqttskhbs1ywf6g6al6ter) |
-| W | Washington Nationals | W with a Capitol cutout and blossoms | Cap | [view](https://www.sportslogos.net/logos/view/57878882025) |
+| W | Washington Nationals | W with a domed building cutout and blossoms | Cap | [view](https://www.sportslogos.net/logos/view/57878882025) |
 
 ### NHL
 
@@ -144,7 +144,7 @@ Cleveland Sirens (starting in 2028, approved by the project owner).
 | Letter | Team | Logo | Type | Source |
 |---|---|---|---|---|
 | A | Atlanta Dream | White A with a star in a shield | Alternate | [view](https://www.sportslogos.net/logos/view/261495002020) |
-| S | Cleveland Sirens | Clear S, but the listing starts in 2028 | Alternate | [view](https://www.sportslogos.net/logos/view/698257342028) |
+| S | Cleveland Sirens | Single letter S | Alternate | [view](https://www.sportslogos.net/logos/view/698257342028) |
 | H | Houston Comets | H crossed by a streaking ball of light | Alternate | [view](https://www.sportslogos.net/logos/view/700745212027) |
 | F | Indiana Fever | Script F with a basketball | Alternate | [view](https://www.sportslogos.net/logos/view/v6t3jvrvccgw0dkgfod2q3kyr) |
 | M | Phoenix Mercury | Lowercase m on an orange and purple ball | Alternate | [view](https://www.sportslogos.net/logos/view/31048542026) |
